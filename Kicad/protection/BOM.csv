@@ -1,0 +1,80 @@
+Reference,Value,Footprint,Datasheet,Note
+C2,22u,Capacitor_THT:CP_Radial_D5.0mm_P2.00mm,,10-16 V; confirm ESR and pitch by MPN
+C3,100n,Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P2.50mm,,
+C4,100n,Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P2.50mm,,Place near U1 VCC/GND
+C100,100p C0G,LogicAnalyzer:C317C101JCG5TA_P5.08mm,,"100 pF C0G, radial pitch 5.08 mm. Either C317C101JCG5TA or C317C101J2G5TA for logic prototype."
+C101,100p C0G,LogicAnalyzer:C317C101JCG5TA_P5.08mm,,"100 pF C0G, radial pitch 5.08 mm. Either C317C101JCG5TA or C317C101J2G5TA for logic prototype."
+C102,100p C0G,LogicAnalyzer:C317C101JCG5TA_P5.08mm,,"100 pF C0G, radial pitch 5.08 mm. Either C317C101JCG5TA or C317C101J2G5TA for logic prototype."
+C103,100p C0G,LogicAnalyzer:C317C101JCG5TA_P5.08mm,,"100 pF C0G, radial pitch 5.08 mm. Either C317C101JCG5TA or C317C101J2G5TA for logic prototype."
+C104,100p C0G,LogicAnalyzer:C317C101JCG5TA_P5.08mm,,"100 pF C0G, radial pitch 5.08 mm. Either C317C101JCG5TA or C317C101J2G5TA for logic prototype."
+C105,100p C0G,LogicAnalyzer:C317C101JCG5TA_P5.08mm,,"100 pF C0G, radial pitch 5.08 mm. Either C317C101JCG5TA or C317C101J2G5TA for logic prototype."
+C106,100p C0G,LogicAnalyzer:C317C101JCG5TA_P5.08mm,,"100 pF C0G, radial pitch 5.08 mm. Either C317C101JCG5TA or C317C101J2G5TA for logic prototype."
+C107,100p C0G,LogicAnalyzer:C317C101JCG5TA_P5.08mm,,"100 pF C0G, radial pitch 5.08 mm. Either C317C101JCG5TA or C317C101J2G5TA for logic prototype."
+D9,1N5817-E3/54,Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal,https://www.vishay.com/docs/88525/1n5817.pdf,DO-41 stripe faces R5.
+D101,1N4148-TAP,Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal,https://www.vishay.com/docs/81857/1n4148.pdf,Odd ref stripe to CLAMPn. Even ref stripe to VCLAMP.
+D102,1N4148-TAP,Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal,https://www.vishay.com/docs/81857/1n4148.pdf,Odd ref stripe to CLAMPn. Even ref stripe to VCLAMP.
+D103,1N4148-TAP,Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal,https://www.vishay.com/docs/81857/1n4148.pdf,Odd ref stripe to CLAMPn. Even ref stripe to VCLAMP.
+D104,1N4148-TAP,Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal,https://www.vishay.com/docs/81857/1n4148.pdf,Odd ref stripe to CLAMPn. Even ref stripe to VCLAMP.
+D105,1N4148-TAP,Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal,https://www.vishay.com/docs/81857/1n4148.pdf,Odd ref stripe to CLAMPn. Even ref stripe to VCLAMP.
+D106,1N4148-TAP,Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal,https://www.vishay.com/docs/81857/1n4148.pdf,Odd ref stripe to CLAMPn. Even ref stripe to VCLAMP.
+D107,1N4148-TAP,Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal,https://www.vishay.com/docs/81857/1n4148.pdf,Odd ref stripe to CLAMPn. Even ref stripe to VCLAMP.
+D108,1N4148-TAP,Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal,https://www.vishay.com/docs/81857/1n4148.pdf,Odd ref stripe to CLAMPn. Even ref stripe to VCLAMP.
+D109,1N4148-TAP,Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal,https://www.vishay.com/docs/81857/1n4148.pdf,Odd ref stripe to CLAMPn. Even ref stripe to VCLAMP.
+D110,1N4148-TAP,Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal,https://www.vishay.com/docs/81857/1n4148.pdf,Odd ref stripe to CLAMPn. Even ref stripe to VCLAMP.
+D111,1N4148-TAP,Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal,https://www.vishay.com/docs/81857/1n4148.pdf,Odd ref stripe to CLAMPn. Even ref stripe to VCLAMP.
+D112,1N4148-TAP,Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal,https://www.vishay.com/docs/81857/1n4148.pdf,Odd ref stripe to CLAMPn. Even ref stripe to VCLAMP.
+D113,1N4148-TAP,Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal,https://www.vishay.com/docs/81857/1n4148.pdf,Odd ref stripe to CLAMPn. Even ref stripe to VCLAMP.
+D114,1N4148-TAP,Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal,https://www.vishay.com/docs/81857/1n4148.pdf,Odd ref stripe to CLAMPn. Even ref stripe to VCLAMP.
+D115,1N4148-TAP,Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal,https://www.vishay.com/docs/81857/1n4148.pdf,Odd ref stripe to CLAMPn. Even ref stripe to VCLAMP.
+D116,1N4148-TAP,Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal,https://www.vishay.com/docs/81857/1n4148.pdf,Odd ref stripe to CLAMPn. Even ref stripe to VCLAMP.
+J1,DUT IN XH11,Connector_JST:JST_XH_B11B-XH-A_1x11_P2.50mm_Vertical,https://www.jst-mfg.com/product/pdf/eng/eXH.pdf,
+J2,POD OUT XH11,Connector_JST:JST_XH_B11B-XH-A_1x11_P2.50mm_Vertical,https://www.jst-mfg.com/product/pdf/eng/eXH.pdf,
+R5,820R,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,,820 ohm ±1%.
+R6,820R,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,,
+R7,10k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,,
+R101,470R,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,,Exact pulse rated MPN TBD
+R102,5.1k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,,Exact pulse rated MPN TBD
+R103,5.1k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,,Exact pulse rated MPN TBD
+R104,330R,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,,
+R105,1M,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,,
+R111,470R,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,,Exact pulse rated MPN TBD
+R112,5.1k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,,Exact pulse rated MPN TBD
+R113,5.1k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,,Exact pulse rated MPN TBD
+R114,330R,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,,
+R115,1M,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,,
+R121,470R,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,,Exact pulse rated MPN TBD
+R122,5.1k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,,Exact pulse rated MPN TBD
+R123,5.1k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,,Exact pulse rated MPN TBD
+R124,330R,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,,
+R125,1M,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,,
+R131,470R,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,,Exact pulse rated MPN TBD
+R132,5.1k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,,Exact pulse rated MPN TBD
+R133,5.1k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,,Exact pulse rated MPN TBD
+R134,330R,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,,
+R135,1M,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,,
+R141,470R,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,,Exact pulse rated MPN TBD
+R142,5.1k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,,Exact pulse rated MPN TBD
+R143,5.1k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,,Exact pulse rated MPN TBD
+R144,330R,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,,
+R145,1M,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,,
+R151,470R,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,,Exact pulse rated MPN TBD
+R152,5.1k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,,Exact pulse rated MPN TBD
+R153,5.1k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,,Exact pulse rated MPN TBD
+R154,330R,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,,
+R155,1M,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,,
+R161,470R,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,,Exact pulse rated MPN TBD
+R162,5.1k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,,Exact pulse rated MPN TBD
+R163,5.1k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,,Exact pulse rated MPN TBD
+R164,330R,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,,
+R165,1M,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,,
+R171,470R,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,,Exact pulse rated MPN TBD
+R172,5.1k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,,Exact pulse rated MPN TBD
+R173,5.1k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,,Exact pulse rated MPN TBD
+R174,330R,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,,
+R175,1M,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,,
+U1,SN74LVC245AN,Package_DIP:DIP-20_W7.62mm_Socket,https://www.ti.com/lit/ds/symlink/sn74lvc245a.pdf,"PDIP-20, pitch between rows 7.62 mm. Fit matching THT socket."
+U2,TL431BILP,Package_TO_SOT_THT:TO-92_Inline_Wide,https://www.ti.com/lit/ds/symlink/tl431.pdf,TI LP TO-92. 1=K 2=A 3=REF. Spread leads to 2.54 mm pitch.
+H1,M3 NPTH,MountingHole:MountingHole_3.2mm_M3,,Use nylon standoff.
+H2,M3 NPTH,MountingHole:MountingHole_3.2mm_M3,,Use nylon standoff.
+H3,M3 NPTH,MountingHole:MountingHole_3.2mm_M3,,Use nylon standoff.
+H4,M3 NPTH,MountingHole:MountingHole_3.2mm_M3,,Use nylon standoff.
