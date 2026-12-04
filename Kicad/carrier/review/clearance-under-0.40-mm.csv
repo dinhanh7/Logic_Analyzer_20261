@@ -1,0 +1,80 @@
+clearance_mm,parallel_overlap_mm,item_A,x_A_mm,y_A_mm,item_B,x_B_mm,y_B_mm
+0.3518,11.321,"Track [/OUT4] on F.Cu, length 13.2286 mm",6.0525,39.1761,"Track [/OUT5] on F.Cu, length 11.3207 mm",7.2043,38.6164
+0.3518,9.256,"Track [/BTN_OK] on F.Cu, length 9.2558 mm",22.5406,15.5748,"Track [/TFT_MOSI] on F.Cu, length 14.4876 mm",21.3888,26.2188
+0.3594,4.888,"Track [/BTN_UP] on B.Cu, length 4.8878 mm",42.5677,14.6482,"Track [/BTN_DOWN] on B.Cu, length 6.2941 mm",42.9996,13.4404
+0.3518,4.874,"Track [/OUT5] on F.Cu, length 6.2621 mm",19.9466,45.0966,"Track [/OUT4] on F.Cu, length 5.4336 mm",18.5584,46.2484
+0.3517,2.905,"Track [/BL_N_BASE] on B.Cu, length 2.9045 mm",70.1553,28.5941,"Track [/BL_N_COL] on B.Cu, length 7.5884 mm",66.7458,29.7458
+0.348,0,"Track [/TFT_CS] on B.Cu, length 12.9108 mm",24.1107,23.86,PTH pad 18 [/GND] of U9,24.11,21.32
+0.3516,0,PTH pad 1 [/BL_N_COL] of R45,64.0,27.0,"Track [/BTN_DOWN] on F.Cu, length 4.6031 mm",65.7032,30.8975
+0.3517,0,"Track [/BL_N_BASE] on B.Cu, length 4.4590 mm",67.0023,25.4411,"Track [/BL_N_COL] on B.Cu, length 7.5884 mm",66.7458,29.7458
+0.3517,0,"Track [/BL_N_BASE] on B.Cu, length 6.3360 mm",73.0598,28.5941,"Track [/BL_N_COL] on B.Cu, length 7.5884 mm",66.7458,29.7458
+0.3517,0,"Track [/GND] on F.Cu, length 16.9706 mm",73.4773,24.0,PTH pad 1 [/LED_STATUS] of R42,62.0,15.0
+0.3517,0,"Track [/BTN_DOWN] on B.Cu, length 0.7472 mm",47.4502,17.891,"Track [/+3V3] on B.Cu, length 11.3137 mm",48.0,20.0
+0.3517,0,"Track [/TFT_BL_CTRL] on B.Cu, length 37.0884 mm",51.5549,55.4451,"Track [/+3V3] on B.Cu, length 11.3137 mm",48.0,20.0
+0.3517,0,"Track [/LED_STATUS] on B.Cu, length 1.8355 mm",56.2468,20.7532,"Track [/TFT_BL] on B.Cu, length 14.3554 mm",53.62,27.1271
+0.3517,0,"Track [/BL_N_COL] on B.Cu, length 7.5884 mm",66.7458,29.7458,"Track [/BTN_DOWN] on B.Cu, length 12.6090 mm",66.9935,43.5065
+0.3517,0,"Track [/GND] on B.Cu, length 6.3434 mm",83.7437,19.386,"Track [/LED1_A] on B.Cu, length 4.2330 mm",81.5468,13.3279
+0.3518,0,"Track [/OUT5] on F.Cu, length 9.1644 mm",13.6845,45.0966,"Track [/OUT4] on F.Cu, length 5.4336 mm",18.5584,46.2484
+0.3518,0,"Track [/OUT5] on F.Cu, length 9.1644 mm",13.6845,45.0966,"Track [/OUT4] on F.Cu, length 13.2286 mm",6.0525,39.1761
+0.3518,0,"Track [/OUT5] on F.Cu, length 2.5395 mm",7.2043,27.2957,"Track [/OUT4] on F.Cu, length 13.2286 mm",6.0525,39.1761
+0.3518,0,"Track [/OUT4] on F.Cu, length 7.8511 mm",24.11,51.8,"Track [/OUT5] on F.Cu, length 6.2621 mm",19.9466,45.0966
+0.3518,0,"Track [/BTN_OK] on F.Cu, length 1.2572 mm",23.4296,14.6858,"Track [/TFT_MOSI] on F.Cu, length 14.4876 mm",21.3888,26.2188
+0.3518,0,"Track [/BTN_OK] on F.Cu, length 2.2195 mm",22.5406,24.8306,"Track [/TFT_MOSI] on F.Cu, length 14.4876 mm",21.3888,26.2188
+0.3518,0,"Track [/GND] on B.Cu, length 9.6313 mm",84.2018,25.6669,PTH pad 1 [/BTN_OK] of SW3,82.25,32.75
+0.3526,0,PTH pad 3 [/BL_N_COL] of Q1,80.08,24.0,"Track [/GND] on B.Cu, length 4.1297 mm",76.7026,22.2974
+0.3526,0,PTH pad 2 [/BL_N_BASE] of Q1,77.54,24.0,"Track [/GND] on B.Cu, length 4.1297 mm",76.7026,22.2974
+0.354,0,"Track [/TFT_SCK] on B.Cu, length 17.4485 mm",16.396,23.766,PTH pad 1 [/GND] of J2,18.0,7.5
+0.3542,0,"Track [/BTN_OK] on F.Cu, length 33.0239 mm",56.4535,14.6858,PTH pad 21 [/TFT_BL_CTRL] of U9,41.89,16.24
+0.3542,0,"Track [/BTN_OK] on F.Cu, length 33.0239 mm",56.4535,14.6858,PTH pad 20 [/TFT_RST] of U9,24.11,16.24
+0.3544,0,PTH pad 2 [/GND] of SW3,82.25,37.25,"Track [/BL_PWR] on F.Cu, length 2.5085 mm",82.483,39.7809
+0.3549,0,"Track [/TFT_BL_CTRL] on B.Cu, length 37.0884 mm",51.5549,55.4451,PTH pad 2 [/GND] of C9,50.0,52.0
+0.3561,0,"Track [/TFT_BL] on B.Cu, length 9.5987 mm",63.7708,14.2873,PTH pad 1 [/LED_STATUS] of R42,62.0,15.0
+0.3572,0,PTH pad 1 [/BL_N_COL] of R45,64.0,27.0,"Track [/BTN_DOWN] on F.Cu, length 10.4312 mm",62.4483,27.131
+0.3572,0,"Track [/BTN_DOWN] on F.Cu, length 0.5116 mm",62.4483,27.6426,PTH pad 1 [/BL_N_COL] of R45,64.0,27.0
+0.3575,0,PTH pad 21 [/TFT_BL_CTRL] of U9,41.89,16.24,"Track [/BTN_UP] on B.Cu, length 2.5815 mm",39.4538,16.4736
+0.3589,0,PTH pad 1 [/BL_N_COL] of R45,64.0,27.0,"Track [/BL_N_BASE] on B.Cu, length 8.4434 mm",58.5589,25.4411
+0.3594,0,"Track [/BTN_DOWN] on B.Cu, length 6.2941 mm",42.9996,13.4404,"Track [/BTN_UP] on B.Cu, length 1.2885 mm",41.2792,14.6482
+0.3594,0,"Track [/BTN_UP] on B.Cu, length 10.4474 mm",46.0239,18.1044,"Track [/BTN_DOWN] on B.Cu, length 6.2941 mm",42.9996,13.4404
+0.3599,0,PTH pad 1 [/GND] of D18,82.0,10.0,"Track [/LED1_A] on B.Cu, length 4.2330 mm",81.5468,13.3279
+0.3601,0,PTH pad 2 [/POD_3V3] of F2,17.0,56.92,"Track [/OUT2] on F.Cu, length 13.6181 mm",22.3099,58.6801
+0.3672,0,"Track [/LED1_A] on B.Cu, length 10.5441 mm",62.0,20.7837,PTH pad 1 [/BL_P_BASE] of R46,65.0,20.0
+0.3683,0,"Track [/TFT_SCK] on B.Cu, length 0.6634 mm",16.396,6.3175,PTH pad 1 [/GND] of J2,18.0,7.5
+0.3694,0,"Track [/BTN_OK] on F.Cu, length 9.2558 mm",22.5406,15.5748,PTH pad 17 [/TFT_CS] of U9,24.11,23.86
+0.3694,0,"Track [/BTN_OK] on F.Cu, length 9.2558 mm",22.5406,15.5748,PTH pad 18 [/GND] of U9,24.11,21.32
+0.3694,0,PTH pad 19 [/TFT_DC] of U9,24.11,18.78,"Track [/BTN_OK] on F.Cu, length 9.2558 mm",22.5406,15.5748
+0.3694,0,PTH pad 20 [/TFT_RST] of U9,24.11,16.24,"Track [/BTN_OK] on F.Cu, length 9.2558 mm",22.5406,15.5748
+0.3708,0,"Track [/TFT_BL] on B.Cu, length 2.6890 mm",63.7708,16.9763,PTH pad 1 [/LED_STATUS] of R42,62.0,15.0
+0.3712,0,"Track [/GND] on B.Cu, length 9.3239 mm",43.407,59.42,PTH pad 1 [/+3V3] of C9,48.0,52.0
+0.3717,0,"Track [/+3V3] on F.Cu, length 27.9898 mm",22.2337,5.6783,PTH pad 5 [/TFT_RST] of J2,28.16,7.5
+0.3717,0,"Track [/+3V3] on F.Cu, length 27.9898 mm",22.2337,5.6783,PTH pad 6 [/TFT_DC] of J2,30.7,7.5
+0.3717,0,PTH pad 7 [/TFT_CS] of J2,33.24,7.5,"Track [/+3V3] on F.Cu, length 27.9898 mm",22.2337,5.6783
+0.3717,0,PTH pad 8 [/TFT_BL] of J2,35.78,7.5,"Track [/+3V3] on F.Cu, length 27.9898 mm",22.2337,5.6783
+0.3717,0,"Track [/+3V3] on F.Cu, length 27.9898 mm",22.2337,5.6783,PTH pad 3 [/TFT_SCK] of J2,23.08,7.5
+0.3717,0,"Track [/+3V3] on F.Cu, length 27.9898 mm",22.2337,5.6783,PTH pad 4 [/TFT_MOSI] of J2,25.62,7.5
+0.3732,0,"Track [/LED_STATUS] on F.Cu, length 12.7173 mm",43.5295,22.5887,"Track [/BTN_DOWN] on F.Cu, length 10.4312 mm",62.4483,27.131
+0.378,0,"Track [/BTN_DOWN] on B.Cu, length 12.6090 mm",66.9935,43.5065,"Track [/BL_N_COL] on B.Cu, length 3.8831 mm",64.0,27.0
+0.3801,0,"Track [/BTN_OK] on F.Cu, length 1.2572 mm",23.4296,14.6858,PTH pad 20 [/TFT_RST] of U9,24.11,16.24
+0.3809,0,"Track [/BL_PWR] on F.Cu, length 34.7021 mm",47.7809,39.7809,PTH pad 2 [/TFT_BL] of R47,53.62,38.0
+0.385,0,PTH pad 2 [/GND] of R44,58.0,33.62,"Track [/BL_N_BASE] on B.Cu, length 28.2100 mm",56.415,27.585
+0.3859,0,PTH pad 3 [/BL_N_COL] of Q1,80.08,24.0,"Track [/GND] on B.Cu, length 4.7652 mm",80.8323,22.2974
+0.3918,0,PTH pad 21 [/TFT_BL_CTRL] of U9,41.89,16.24,"Track [/BTN_UP] on B.Cu, length 1.2885 mm",41.2792,14.6482
+0.392,0,"Track [/OUT1] on B.Cu, length 1.7187 mm",17.5817,60.0475,PTH pad 1 [/+3V3] of F2,17.0,62.0
+0.3941,0,PTH pad 2 [/BL_P_BASE] of R45,71.62,27.0,"Track [/BL_N_BASE] on B.Cu, length 2.9045 mm",70.1553,28.5941
+0.3941,0,PTH pad 6 [/OUT4] of U9,24.11,51.8,"Track [/GND] on B.Cu, length 9.1118 mm",22.3159,48.5141
+0.3941,0,"Track [/GND] on B.Cu, length 9.1118 mm",22.3159,48.5141,PTH pad 7 [/OUT5] of U9,24.11,49.26
+0.3941,0,PTH pad 5 [/OUT3] of U9,24.11,54.34,"Track [/GND] on B.Cu, length 9.1118 mm",22.3159,48.5141
+0.3941,0,PTH pad 4 [/OUT2] of U9,24.11,56.88,"Track [/GND] on B.Cu, length 9.1118 mm",22.3159,48.5141
+0.3946,0,"Track [/OUT3] on F.Cu, length 18.0689 mm",24.11,54.34,"Track [/OUT2] on F.Cu, length 5.4460 mm",8.6918,58.6801
+0.3957,0,"Track [/OUT5] on F.Cu, length 11.3207 mm",7.2043,38.6164,PTH pad 7 [/OUT6] of J4,9.0,28.0
+0.3957,0,PTH pad 8 [/OUT7] of J4,9.0,30.5,"Track [/OUT5] on F.Cu, length 11.3207 mm",7.2043,38.6164
+0.3957,0,"Track [/OUT5] on F.Cu, length 11.3207 mm",7.2043,38.6164,PTH pad 9 [/POD_3V3] of J4,9.0,33.0
+0.3957,0,PTH pad 10 [/GND] of J4,9.0,35.5,"Track [/OUT5] on F.Cu, length 11.3207 mm",7.2043,38.6164
+0.3961,0,PTH pad 12 [/BTN_DOWN] of U9,24.11,36.56,"Track [/GND] on F.Cu, length 2.0930 mm",24.11,34.02
+0.3961,0,PTH pad 37 [unconnected-(U9-3V3_EN-Pad37)] of U9,41.89,56.88,"Track [/+3V3] on B.Cu, length 17.5891 mm",29.4526,66.7774
+0.3961,0,PTH pad 19 [/TFT_DC] of U9,24.11,18.78,"Track [/GND] on B.Cu, length 8.6408 mm",24.11,21.32
+0.3961,0,PTH pad 4 [/OUT2] of U9,24.11,56.88,"Track [/GND] on B.Cu, length 2.5372 mm",22.3159,57.6259
+0.3961,0,PTH pad 7 [/OUT5] of U9,24.11,49.26,"Track [/GND] on B.Cu, length 2.5372 mm",24.11,46.72
+0.3967,0,PTH pad 1 [/+3V3] of C9,48.0,52.0,"Track [/GND] on F.Cu, length 6.2464 mm",45.5831,46.72
+0.3974,0,PTH pad 1 [/+3V3] of F2,17.0,62.0,"Track [/OUT1] on B.Cu, length 0.6972 mm",18.797,61.2628
+0.3974,0,"Track [/OUT1] on F.Cu, length 5.3130 mm",24.11,61.96,PTH pad 1 [/+3V3] of F2,17.0,62.0
+0.3983,0,PTH pad 1 [/GND] of D17,73.0,11.0,"Track [/LED0_A] on B.Cu, length 5.1067 mm",71.929,7.0

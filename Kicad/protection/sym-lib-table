@@ -1,0 +1,1 @@
+(sym_lib_table (version 7) (lib (name "LogicProtection") (type "KiCad") (uri "${KIPRJMOD}/LogicProtection.kicad_sym") (options "") (descr "SN74LVC245A, TI pin numbering")))
