@@ -3,9 +3,6 @@
 build/
 third_party/
 __pycache__/
+*.pyc
 *.sr
 *.raw
-
-# QA evidence intentionally retains sigrok sessions and raw fixtures.
-!results/**/*.sr
-!results/**/*.raw

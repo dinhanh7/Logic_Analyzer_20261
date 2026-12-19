@@ -6,6 +6,6 @@ if [[ ! -x "$RP2350_ROOT/.local/bin/pulseview" ]]; then echo 'Run scripts/build.
 conn="${1:-/dev/ttyACM0}"
 if [[ $# -gt 0 ]]; then shift; fi
 if [[ ! -r "$conn" || ! -w "$conn" ]]; then
-    echo "Cannot access $conn. See scripts/doctor.sh and README.md (serial permissions)." >&2; exit 1
+    echo "Cannot access $conn. (serial permissions: add your user to group dialout)." >&2; exit 1
 fi
 exec "$RP2350_ROOT/.local/bin/pulseview" -d "rp2350-la:conn=$conn" "$@"

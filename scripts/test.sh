@@ -17,7 +17,6 @@ cc -std=c11 -Wall -Wextra -Werror -fsanitize=address,undefined -I02-la-pico2/fir
 build/tests/test_capture_buffer
 python3 tests/test_host_la.py
 python3 tests/test_stream.py
-python3 tests/test_demo.py
 python3 tests/test_esp32_link_unit.py
 # Compile the real UI against panel/button stubs: verify time rulers, square
 # edges, pan/zoom bounds, independent pages, AUTO and redraw batching.

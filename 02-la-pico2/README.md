@@ -5,7 +5,7 @@ UART/I2C/SPI/CAN trên máy, màn hình TFT ST7735 1.8" (xoay ngang 160×128) v�
 4 nút nhấn.
 
 - `firmware/` — mã nguồn firmware + `logic_capture.pio`.
-- `protocol/` — `lar2.h` (khung USB CDC dùng chung với host), `PROTOCOL.md`.
+- `protocol/` — `lar2.h` (khung USB CDC dùng chung với host) và `trigger_match.h`.
 - `prebuilt/rp2350_la.uf2` — bản build sẵn của `firmware/`.
 
 ## Nạp (chạy từ repo root)
