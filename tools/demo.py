@@ -16,7 +16,7 @@ import lar2
 
 ROOT = Path(__file__).resolve().parents[1]
 CLI = ROOT / 'scripts/run-sigrok-cli.sh'
-GUI = ROOT / 'build/pulseview/pulseview'
+GUI = ROOT / '.local/bin/pulseview'
 PROTOCOLS = {
     'UART': ('uart:rx=CH0:baudrate=115200', 'uart=rx-data', '4C 41 31 32 33 34'),
     'I2C': ('i2c:scl=CH1:sda=CH2', 'i2c=address-write', 'Address write: 68'),
