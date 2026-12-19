@@ -1,0 +1,9 @@
+{
+  "counts": {
+    "FAIL": 1,
+    "PASS": 5
+  },
+  "exit_code": 1,
+  "complete_matrix": false,
+  "product_qualified": false
+}

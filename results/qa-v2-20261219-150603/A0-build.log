@@ -1,0 +1,8 @@
+tests/qa_decoder_bridge.c:5:10: fatal error: decoders.h: No such file or directory
+    5 | #include "decoders.h"
+      |          ^~~~~~~~~~~~
+compilation terminated.
+cc1: fatal error: firmware/decoders.c: No such file or directory
+compilation terminated.
+cc1: fatal error: firmware/autodetect.c: No such file or directory
+compilation terminated.
