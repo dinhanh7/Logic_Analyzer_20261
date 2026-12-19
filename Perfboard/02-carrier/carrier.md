@@ -28,7 +28,7 @@ Xem `carrier.png` / `carrier.svg` để đặt linh kiện. Hàn dây theo bản
 | GP16 (21) | TFT BL (J2.8) |
 | GP22 (29) | SW4.1 |
 | RUN (30) | SW5.1 |
-| GP27 (32) | J5.1 (CAL) |
+| GP27 (32) | để trống |
 | 3V3 (36) | rail 3V3 |
 | VBUS (40) | F1.2 |
 | GND/AGND (3,8,13,18,23,28,33,38) | GND |
@@ -38,12 +38,12 @@ Xem `carrier.png` / `carrier.svg` để đặt linh kiện. Hàn dây theo bản
 
 GND · 3V3 · SCK · MOSI · RST · DC · CS · BL — nối như bảng Pico ở trên.
 
-## Nút, CAL, nguồn, LED
+## Nút, nguồn, LED
 
 - SW1–SW5: chân 1 → GP8/GP9/GP12/GP22/RUN; chân 3 → GND.
-- J5 CAL: 1 → GP27, 2 → GND.
+- J5: để trống, firmware không dùng GP27.
 - F1: 1 → J4.11, 2 → VBUS. F2: 1 → J4.9, 2 → 3V3.
 - 3V3: Pico.36, TFT.2, C9.+, C10.+, F2.2, R41.2.
-- GND: Pico GND, TFT.1, J4.10, J5.2, C9.–, C10.–, SW*.3, D17.K.
+- GND: Pico GND, TFT.1, J4.10, C9.–, C10.–, SW*.3, D17.K.
 - C9, C10 (22µF): + → 3V3, – → GND.
 - D17 LED: A → R41 (1kΩ) → 3V3; K → GND.
