@@ -1,0 +1,33 @@
+Reference,Value,Footprint,Datasheet,Note
+C9,10u / 16V,Capacitor_THT:CP_Radial_D5.0mm_P2.00mm,,"Polarized radial 10 uF 16 V, body 5 mm max, pitch 2 mm."
+C10,10u / 16V,Capacitor_THT:CP_Radial_D5.0mm_P2.00mm,,"Polarized radial 10 uF 16 V, body 5 mm max, pitch 2 mm."
+D17,PWR,LED_THT:LED_D3.0mm,,3 mm through-hole LED. Pin 1 is cathode.
+D18,STATUS,LED_THT:LED_D3.0mm,,3 mm through-hole LED. Pin 1 is cathode.
+F1,MF-R010,LogicAnalyzer:PTC_MF-R010_P5.08mm,https://bourns.com/docs/product-datasheets/mf-r.pdf,"Radial resettable PTC, 100 mA nominal at 23 C."
+F2,MF-R010,LogicAnalyzer:PTC_MF-R010_P5.08mm,https://bourns.com/docs/product-datasheets/mf-r.pdf,"Radial resettable PTC, 100 mA nominal at 23 C."
+H2,M3 / 3.2mm,LogicAnalyzer:Hole_M3,,Use nylon standoff.
+H4,M3 / 3.2mm,LogicAnalyzer:Hole_M3,,Use nylon standoff.
+H5,M3 / 3.2mm,LogicAnalyzer:Hole_M3,,Use nylon standoff.
+H6,M3 / 3.2mm,LogicAnalyzer:Hole_M3,,Use nylon standoff.
+J2,TFT SOCKET / 3V3 ONLY,LogicAnalyzer:TFT_Socket_1x08,,Female 2.54 mm socket. Confirm module pin order and mating orientation. Use a short mapped adapter if different.
+J4,CARRIER IN XH11,LogicAnalyzer:JST_XH_B11B-XH-A_1x11_P2.50mm_Vertical,https://www.jst-mfg.com/product/pdf/eng/eXH.pdf,JST XH 2.50 mm; pins 1–8 CH; 9 3V3; 10 GND; 11 USB_5V.
+Q1,2N3904BU,Package_TO_SOT_THT:TO-92_Inline_Wide,https://www.onsemi.com/pdf/datasheet/2N3904-d.pdf,onsemi TO-92 1=E 2=B 3=C; spread leads to 2.54 mm pitch.
+Q2,2N3906BU,Package_TO_SOT_THT:TO-92_Inline_Wide,https://www.onsemi.com/pdf/datasheet/2N3906-d.pdf,onsemi TO-92 1=E 2=B 3=C; spread leads to 2.54 mm pitch.
+R41,1k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,,
+R42,1k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,,
+R43,4k7,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,,
+R44,47k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,,
+R45,4k7,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,,
+R46,47k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,,
+R47,100R,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,,Through-hole 1/4 W. Confirm backlight current and brightness on module.
+R48,100k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,,
+SW1,UP,LogicAnalyzer:SW_6mm,,Low-profile 6 x 6 mm THT momentary normally open. Pad grid 6.5 x 4.5 mm.
+SW2,DOWN,LogicAnalyzer:SW_6mm,,Low-profile 6 x 6 mm THT momentary normally open. Pad grid 6.5 x 4.5 mm.
+SW3,OK,LogicAnalyzer:SW_6mm,,Low-profile 6 x 6 mm THT momentary normally open. Pad grid 6.5 x 4.5 mm.
+SW4,BACK,LogicAnalyzer:SW_6mm,,Low-profile 6 x 6 mm THT momentary normally open. Pad grid 6.5 x 4.5 mm.
+SW5,RESET,LogicAnalyzer:SW_SPST_Omron_B3F-315x_Angled,https://components.omron.com/eu-en/system/files/2023-01/datasheet_pdf/A070-E1.pdf,"B3F-3150 candidate for this footprint, right angle projected plunger, normally open. Check access and switch reach."
+U9,Pico 2 + 2x female 1x20,LogicAnalyzer:Pico2_Sockets,https://datasheets.raspberrypi.com/pico/pico-2-datasheet.pdf,Fit two female 1x20 2.54 mm sockets on B.Cu; row spacing 17.78 mm. Micro USB faces the lower edge.
+H2,M3 NPTH,LogicAnalyzer:Hole_M3,,Use nylon standoff.
+H4,M3 NPTH,LogicAnalyzer:Hole_M3,,Use nylon standoff.
+H5,M3 NPTH,LogicAnalyzer:Hole_M3,,Use nylon standoff.
+H6,M3 NPTH,LogicAnalyzer:Hole_M3,,Use nylon standoff.

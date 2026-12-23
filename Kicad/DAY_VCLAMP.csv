@@ -1,0 +1,23 @@
+Harness,From,To,Signal,Note
+PANEL,DUT socket 1,XHP-11 1,CH0,Plug into J1 for PROTECTED or J4 for DIRECT
+PANEL,DUT socket 2,XHP-11 2,CH1,Plug into J1 for PROTECTED or J4 for DIRECT
+PANEL,DUT socket 3,XHP-11 3,CH2,Plug into J1 for PROTECTED or J4 for DIRECT
+PANEL,DUT socket 4,XHP-11 4,CH3,Plug into J1 for PROTECTED or J4 for DIRECT
+PANEL,DUT socket 5,XHP-11 5,CH4,Plug into J1 for PROTECTED or J4 for DIRECT
+PANEL,DUT socket 6,XHP-11 6,CH5,Plug into J1 for PROTECTED or J4 for DIRECT
+PANEL,DUT socket 7,XHP-11 7,CH6,Plug into J1 for PROTECTED or J4 for DIRECT
+PANEL,DUT socket 8,XHP-11 8,CH7,Plug into J1 for PROTECTED or J4 for DIRECT
+PANEL,DUT socket 9,XHP-11 10,GND REF,Black
+PANEL,No conductor,XHP-11 9,NC,Omit the crimp terminal
+PANEL,No conductor,XHP-11 11,NC,Omit the terminal. USB 5 V must not leave the box.
+POD OUT,Protection J2 1,Carrier J4 1,CH0,1:1. Pins 9 and 11 feed 3V3 and USB_5V from carrier to pod.
+POD OUT,Protection J2 2,Carrier J4 2,CH1,1:1. Pins 9 and 11 feed 3V3 and USB_5V from carrier to pod.
+POD OUT,Protection J2 3,Carrier J4 3,CH2,1:1. Pins 9 and 11 feed 3V3 and USB_5V from carrier to pod.
+POD OUT,Protection J2 4,Carrier J4 4,CH3,1:1. Pins 9 and 11 feed 3V3 and USB_5V from carrier to pod.
+POD OUT,Protection J2 5,Carrier J4 5,CH4,1:1. Pins 9 and 11 feed 3V3 and USB_5V from carrier to pod.
+POD OUT,Protection J2 6,Carrier J4 6,CH5,1:1. Pins 9 and 11 feed 3V3 and USB_5V from carrier to pod.
+POD OUT,Protection J2 7,Carrier J4 7,CH6,1:1. Pins 9 and 11 feed 3V3 and USB_5V from carrier to pod.
+POD OUT,Protection J2 8,Carrier J4 8,CH7,1:1. Pins 9 and 11 feed 3V3 and USB_5V from carrier to pod.
+POD OUT,Protection J2 9,Carrier J4 9,3V3,1:1. Pins 9 and 11 feed 3V3 and USB_5V from carrier to pod.
+POD OUT,Protection J2 10,Carrier J4 10,GND,1:1. Pins 9 and 11 feed 3V3 and USB_5V from carrier to pod.
+POD OUT,Protection J2 11,Carrier J4 11,USB_5V,1:1. Power flows from carrier to pod.

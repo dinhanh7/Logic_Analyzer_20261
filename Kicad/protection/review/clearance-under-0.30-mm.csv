@@ -1,0 +1,53 @@
+clearance_mm,parallel_overlap_mm,item_A,x_A_mm,y_A_mm,item_B,x_B_mm,y_B_mm
+0.2775,26.465,"Track [/BUF_IN0] on F.Cu, length 37.8498 mm",54.6549,83.8051,"Track [/BUF_IN1] on F.Cu, length 26.4648 mm",53.1924,82.7276
+0.2886,15.102,"Track [/BUF_IN2] on F.Cu, length 15.1020 mm",51.741,81.639,"Track [/BUF_IN1] on F.Cu, length 26.4648 mm",53.1924,82.7276
+0.2767,7.733,"Track [/OUT4] on B.Cu, length 10.6198 mm",43.1299,82.9899,"Track [/OUT5] on B.Cu, length 7.7332 mm",41.6666,84.0666
+0.2767,4.847,"Track [/OUT6] on B.Cu, length 4.8466 mm",40.2033,85.1433,"Track [/OUT5] on B.Cu, length 7.7332 mm",41.6666,84.0666
+0.2767,1.746,"Track [/BUF_IN4] on B.Cu, length 4.2807 mm",45.8769,76.0269,"Track [/BUF_IN6] on B.Cu, length 4.8742 mm",44.4265,79.0
+0.2767,0,PTH pad 1 [/CLAMP5] of D111,60.0,53.5,"Track [/GND] on F.Cu, length 2.7208 mm",58.2967,51.8233
+0.2767,0,PTH pad 1 [/CLAMP3] of D107,38.0,53.5,"Track [/GND] on F.Cu, length 2.7209 mm",39.0176,51.8233
+0.2767,0,"Track [/OUT6] on B.Cu, length 4.8466 mm",40.2033,85.1433,PTH pad 11 [/OUT7] of U1,39.14,86.62
+0.2767,0,"Track [/OUT5] on B.Cu, length 3.6111 mm",44.22,86.62,"Track [/OUT4] on B.Cu, length 10.6198 mm",43.1299,82.9899
+0.2767,0,PTH pad 1 [/CLAMP4] of D109,49.0,53.5,"Track [/GND] on F.Cu, length 2.7208 mm",47.2967,51.8233
+0.2767,0,"Track [/OUT4] on B.Cu, length 10.6198 mm",43.1299,82.9899,"Track [/OUT5] on B.Cu, length 12.6337 mm",33.9334,84.0666
+0.2767,0,"Track [/OUT6] on B.Cu, length 11.1111 mm",35.3567,85.1433,"Track [/OUT5] on B.Cu, length 7.7332 mm",41.6666,84.0666
+0.2767,0,"Track [/OUT6] on B.Cu, length 2.0884 mm",41.68,86.62,"Track [/OUT5] on B.Cu, length 7.7332 mm",41.6666,84.0666
+0.2767,0,"Track [/BUF_IN5] on F.Cu, length 1.3371 mm",45.7111,74.67,"Track [/BUF_IN4] on F.Cu, length 0.0001 mm",45.8769,76.027
+0.2767,0,"Track [/BUF_IN6] on B.Cu, length 15.8594 mm",47.8731,75.5534,"Track [/BUF_IN4] on B.Cu, length 4.2807 mm",45.8769,76.0269
+0.2767,0,PTH pad 1 [/CLAMP2] of D105,27.0,53.5,"Track [/GND] on F.Cu, length 2.7208 mm",25.2967,51.8233
+0.2767,0,"Track [/GND] on F.Cu, length 2.7209 mm",72.0176,51.8233,PTH pad 1 [/CLAMP6] of D113,71.0,53.5
+0.2767,0,"Track [/GND] on F.Cu, length 2.7208 mm",14.2967,51.8233,PTH pad 1 [/CLAMP1] of D103,16.0,53.5
+0.2768,0,"Track [/BUF_IN5] on F.Cu, length 1.3371 mm",45.7111,74.67,"Track [/BUF_IN4] on F.Cu, length 0.4501 mm",46.327,76.027
+0.2773,0,PTH pad 1 [/CLAMP3] of D107,38.0,53.5,"Track [/GND] on F.Cu, length 2.3712 mm",40.6943,53.5
+0.2773,0,PTH pad 1 [/CLAMP2] of D105,27.0,53.5,"Track [/GND] on F.Cu, length 2.3712 mm",28.0175,51.8233
+0.2773,0,"Track [/GND] on F.Cu, length 2.3712 mm",17.0175,51.8233,PTH pad 1 [/CLAMP1] of D103,16.0,53.5
+0.2773,0,PTH pad 1 [/CLAMP5] of D111,60.0,53.5,"Track [/GND] on F.Cu, length 2.3712 mm",61.0175,51.8233
+0.2773,0,PTH pad 1 [/CLAMP4] of D109,49.0,53.5,"Track [/GND] on F.Cu, length 2.3712 mm",50.0175,51.8233
+0.2775,0,"Track [/BUF_IN0] on F.Cu, length 37.8498 mm",54.6549,83.8051,"Track [/BUF_IN1] on F.Cu, length 13.7569 mm",26.7276,82.7276
+0.2775,0,"Track [/BUF_IN0] on F.Cu, length 37.8498 mm",54.6549,83.8051,"Track [/BUF_IN1] on F.Cu, length 5.2716 mm",56.92,79.0
+0.2778,0,PTH pad 2 [/USB_5V] of D9,79.16,90.0,"Track [/CLAMP_FEED] on F.Cu, length 11.0444 mm",82.0222,91.9778
+0.2778,0,"Track [/VCLAMP] on F.Cu, length 11.0000 mm",49.0,55.7222,PTH pad 2 [/CLAMP3] of D108,45.62,57.4
+0.2778,0,PTH pad 2 [/CLAMP2] of D106,34.62,57.4,"Track [/VCLAMP] on F.Cu, length 11.0000 mm",38.0,55.7222
+0.2778,0,"Track [/VCLAMP] on F.Cu, length 9.3222 mm",69.3222,55.7222,PTH pad 2 [/CLAMP5] of D112,67.62,57.4
+0.2778,0,PTH pad 2 [/CLAMP4] of D110,56.62,57.4,"Track [/VCLAMP] on F.Cu, length 11.0000 mm",60.0,55.7222
+0.2778,0,"Track [/VCLAMP] on F.Cu, length 9.3222 mm",16.0,55.7222,PTH pad 2 [/CLAMP0] of D102,12.62,57.4
+0.2778,0,"Track [/VCLAMP] on F.Cu, length 11.0000 mm",27.0,55.7222,PTH pad 2 [/CLAMP1] of D104,23.62,57.4
+0.2793,0,PTH pad 2 [/BUF_IN5] of R154,63.0,68.62,"Track [/BUF_IN7] on F.Cu, length 35.2073 mm",83.5207,67.1407
+0.2793,0,"Track [/BUF_IN7] on F.Cu, length 35.2073 mm",83.5207,67.1407,PTH pad 2 [/BUF_IN6] of R164,74.0,68.62
+0.2793,0,"Track [/BUF_IN7] on F.Cu, length 35.2073 mm",83.5207,67.1407,PTH pad 2 [/BUF_IN4] of R144,52.0,68.62
+0.2799,0,PTH pad 2 [/GND] of U2,87.54,78.0,"Track [/CLAMP_REF] on F.Cu, length 13.2202 mm",75.4299,76.5701
+0.2799,0,PTH pad 1 [/VCLAMP] of U2,85.0,78.0,"Track [/CLAMP_REF] on F.Cu, length 13.2202 mm",75.4299,76.5701
+0.2814,0,"Track [/GND] on F.Cu, length 7.6372 mm",48.3014,71.3186,PTH pad 1 [/BUF_IN4] of R145,50.0,73.0
+0.2814,0,PTH pad 1 [/BUF_IN2] of R125,28.0,73.0,"Track [/GND] on F.Cu, length 7.6372 mm",26.3014,71.3186
+0.2814,0,"Track [/GND] on F.Cu, length 7.6372 mm",15.3014,71.3186,PTH pad 1 [/BUF_IN1] of R115,17.0,73.0
+0.2819,0,PTH pad 14 [/OUT4] of U1,46.76,86.62,"Track [/OUT3] on F.Cu, length 27.8809 mm",47.8809,85.1381
+0.2819,0,PTH pad 11 [/OUT7] of U1,39.14,86.62,"Track [/OUT3] on F.Cu, length 27.8809 mm",47.8809,85.1381
+0.2819,0,PTH pad 12 [/OUT6] of U1,41.68,86.62,"Track [/OUT3] on F.Cu, length 27.8809 mm",47.8809,85.1381
+0.2819,0,PTH pad 13 [/OUT5] of U1,44.22,86.62,"Track [/OUT3] on F.Cu, length 27.8809 mm",47.8809,85.1381
+0.2852,0,"Track [/CH5] on F.Cu, length 10.0000 mm",61.5148,12.5148,PTH pad 1 [/CH4] of R141,52.0,14.0
+0.2886,0,"Track [/BUF_IN2] on F.Cu, length 3.7321 mm",54.38,79.0,"Track [/BUF_IN1] on F.Cu, length 26.4648 mm",53.1924,82.7276
+0.2886,0,"Track [/BUF_IN1] on F.Cu, length 26.4648 mm",53.1924,82.7276,"Track [/BUF_IN2] on F.Cu, length 12.2174 mm",36.639,81.639
+0.2891,0,"Track [/GND] on F.Cu, length 7.6218 mm",77.9309,71.3109,PTH pad 1 [/BUF_IN6] of R165,72.0,73.0
+0.2891,0,"Track [/GND] on F.Cu, length 7.6218 mm",59.3091,71.3109,PTH pad 1 [/BUF_IN5] of R155,61.0,73.0
+0.2942,0,"Track [/VCLAMP] on B.Cu, length 7.6116 mm",72.6942,55.7058,PTH pad 2 [/CLAMP6] of D114,78.62,57.4
+0.2977,0,"Track [/BUF_IN6] on B.Cu, length 2.7187 mm",67.7836,71.5023,PTH pad 2 [/GND] of R155,68.62,73.0

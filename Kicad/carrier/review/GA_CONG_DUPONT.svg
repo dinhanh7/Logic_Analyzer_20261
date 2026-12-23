@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="150mm" height="100mm" viewBox="0 0 150 100">
+<rect width="150" height="100" fill="white"/>
+<g font-family="DejaVu Sans" fill="#203741" font-size="3">
+ <text x="10" y="11" font-size="5" font-weight="bold">Gá ổ Dupont · nhìn từ ngoài vách</text>
+ <text x="10" y="18">Ướm 1:1 · tâm và khoảng vít dự thảo, khe lấy theo thân socket thật</text>
+ <g fill="none" stroke="#365c64" stroke-width=".22">
+  <rect x="12" y="29" width="42" height="12" rx="1"/>
+  <rect x="21.4" y="33.5" width="23.2" height="3" stroke-dasharray=".8 .5"/>
+  <circle cx="16" cy="35" r="1.6"/><circle cx="50" cy="35" r="1.6"/>
+  <path d="M16 44v5m34-5v5m-34-2.5h34M12 90h50m-50-2v4m50-4v4"/>
+ </g>
+ <path d="M22.84 31l-1 1.6h2z" fill="#203741"/>
+ <g font-size="1.7" text-anchor="middle">
+  <text x="22.84" y="36">0</text><text x="25.38" y="36">1</text><text x="27.92" y="36">2</text>
+  <text x="30.46" y="36">3</text><text x="33" y="36">4</text><text x="35.54" y="36">5</text>
+  <text x="38.08" y="36">6</text><text x="40.62" y="36">7</text><text x="43.16" y="36">G</text>
+ </g>
+ <text x="30" y="54">34 mm</text>
+ <text x="62" y="31">2 vít M3 có lỗ Ø3,2 mm</text>
+ <text x="62" y="37">CH0–GND cách tâm 20,32 mm</text>
+ <text x="62" y="43">G = GND REF · dây đen</text>
+ <text x="10" y="65">Dùng thanh gá mặt ngoài có vai chặn và thanh kẹp sau vách.</text>
+ <text x="10" y="71">Chừa chỗ đủ cho thân đầu Dupont, cách điện riêng chín đuôi hàn.</text>
+ <text x="10" y="77">Neo bó dây vào cùng vách, đặt điểm neo sau đoạn uốn mềm.</text>
+ <text x="66" y="91">50 mm</text>
+</g></svg>

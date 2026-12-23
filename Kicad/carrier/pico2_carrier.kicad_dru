@@ -1,0 +1,13 @@
+(version 1)
+(rule "Hand-solder signal routes"
+ (condition "A.NetName == '/OUT*' || A.NetName == '/TFT_SCK' || A.NetName == '/TFT_MOSI' || A.NetName == '/TFT_CS' || A.NetName == '/TFT_DC' || A.NetName == '/TFT_RST' || A.NetName == '/TFT_BL_CTRL' || A.NetName == '/CAL_OUT' || A.NetName == '/RUN'")
+ (constraint track_width (min 0.8mm)))
+
+(rule "VSYS test feed"
+ (condition "A.NetName == '/VSYS'")
+ (constraint track_width (min 1.2mm)))
+
+(rule "USB VBUS width and clearance"
+ (condition "A.NetName == '/USB_5V' || A.NetName == '/VBUS_RAW'")
+ (constraint track_width (min 0.8mm))
+ (constraint clearance (min 0.25mm)))

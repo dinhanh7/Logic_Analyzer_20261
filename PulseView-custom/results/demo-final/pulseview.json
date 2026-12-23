@@ -1,0 +1,2128 @@
+{
+    "channels": [
+        "CH0",
+        "CH1",
+        "CH2",
+        "CH3",
+        "CH4",
+        "CH5",
+        "CH6",
+        "CH7"
+    ],
+    "decoders": [
+        {
+            "annotations": [
+                {
+                    "class": "rx-data-bit",
+                    "sample": 32986,
+                    "text": "0",
+                    "visible": false
+                },
+                {
+                    "class": "rx-data-bit",
+                    "sample": 33203,
+                    "text": "0",
+                    "visible": false
+                },
+                {
+                    "class": "rx-data-bit",
+                    "sample": 33420,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "rx-data-bit",
+                    "sample": 33637,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "rx-data-bit",
+                    "sample": 33854,
+                    "text": "0",
+                    "visible": false
+                },
+                {
+                    "class": "rx-data-bit",
+                    "sample": 34071,
+                    "text": "0",
+                    "visible": false
+                },
+                {
+                    "class": "rx-data-bit",
+                    "sample": 34288,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "rx-data-bit",
+                    "sample": 34505,
+                    "text": "0",
+                    "visible": false
+                },
+                {
+                    "class": "rx-data-bit",
+                    "sample": 35156,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "rx-data-bit",
+                    "sample": 35373,
+                    "text": "0",
+                    "visible": false
+                },
+                {
+                    "class": "rx-data-bit",
+                    "sample": 35590,
+                    "text": "0",
+                    "visible": false
+                },
+                {
+                    "class": "rx-data-bit",
+                    "sample": 35807,
+                    "text": "0",
+                    "visible": false
+                },
+                {
+                    "class": "rx-data-bit",
+                    "sample": 36024,
+                    "text": "0",
+                    "visible": false
+                },
+                {
+                    "class": "rx-data-bit",
+                    "sample": 36241,
+                    "text": "0",
+                    "visible": false
+                },
+                {
+                    "class": "rx-data-bit",
+                    "sample": 36458,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "rx-data-bit",
+                    "sample": 36675,
+                    "text": "0",
+                    "visible": false
+                },
+                {
+                    "class": "rx-data-bit",
+                    "sample": 37326,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "rx-data-bit",
+                    "sample": 37543,
+                    "text": "0",
+                    "visible": false
+                },
+                {
+                    "class": "rx-data-bit",
+                    "sample": 37760,
+                    "text": "0",
+                    "visible": false
+                },
+                {
+                    "class": "rx-data-bit",
+                    "sample": 37977,
+                    "text": "0",
+                    "visible": false
+                },
+                {
+                    "class": "rx-data-bit",
+                    "sample": 38194,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "rx-data-bit",
+                    "sample": 38411,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "rx-data-bit",
+                    "sample": 38628,
+                    "text": "0",
+                    "visible": false
+                },
+                {
+                    "class": "rx-data-bit",
+                    "sample": 38845,
+                    "text": "0",
+                    "visible": false
+                },
+                {
+                    "class": "rx-data-bit",
+                    "sample": 39496,
+                    "text": "0",
+                    "visible": false
+                },
+                {
+                    "class": "rx-data-bit",
+                    "sample": 39713,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "rx-data-bit",
+                    "sample": 39930,
+                    "text": "0",
+                    "visible": false
+                },
+                {
+                    "class": "rx-data-bit",
+                    "sample": 40147,
+                    "text": "0",
+                    "visible": false
+                },
+                {
+                    "class": "rx-data-bit",
+                    "sample": 40364,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "rx-data-bit",
+                    "sample": 40581,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "rx-data-bit",
+                    "sample": 40798,
+                    "text": "0",
+                    "visible": false
+                },
+                {
+                    "class": "rx-data-bit",
+                    "sample": 41015,
+                    "text": "0",
+                    "visible": false
+                },
+                {
+                    "class": "rx-data-bit",
+                    "sample": 41666,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "rx-data-bit",
+                    "sample": 41883,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "rx-data-bit",
+                    "sample": 42100,
+                    "text": "0",
+                    "visible": false
+                },
+                {
+                    "class": "rx-data-bit",
+                    "sample": 42317,
+                    "text": "0",
+                    "visible": false
+                },
+                {
+                    "class": "rx-data-bit",
+                    "sample": 42534,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "rx-data-bit",
+                    "sample": 42751,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "rx-data-bit",
+                    "sample": 42968,
+                    "text": "0",
+                    "visible": false
+                },
+                {
+                    "class": "rx-data-bit",
+                    "sample": 43185,
+                    "text": "0",
+                    "visible": false
+                },
+                {
+                    "class": "rx-data-bit",
+                    "sample": 43836,
+                    "text": "0",
+                    "visible": false
+                },
+                {
+                    "class": "rx-data-bit",
+                    "sample": 44053,
+                    "text": "0",
+                    "visible": false
+                },
+                {
+                    "class": "rx-data-bit",
+                    "sample": 44270,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "rx-data-bit",
+                    "sample": 44487,
+                    "text": "0",
+                    "visible": false
+                },
+                {
+                    "class": "rx-data-bit",
+                    "sample": 44704,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "rx-data-bit",
+                    "sample": 44921,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "rx-data-bit",
+                    "sample": 45138,
+                    "text": "0",
+                    "visible": false
+                },
+                {
+                    "class": "rx-data-bit",
+                    "sample": 45355,
+                    "text": "0",
+                    "visible": false
+                },
+                {
+                    "class": "rx-data-bit",
+                    "sample": 46007,
+                    "text": "0",
+                    "visible": false
+                },
+                {
+                    "class": "rx-data-bit",
+                    "sample": 46224,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "rx-data-bit",
+                    "sample": 46441,
+                    "text": "0",
+                    "visible": false
+                },
+                {
+                    "class": "rx-data-bit",
+                    "sample": 46658,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "rx-data-bit",
+                    "sample": 46875,
+                    "text": "0",
+                    "visible": false
+                },
+                {
+                    "class": "rx-data-bit",
+                    "sample": 47092,
+                    "text": "0",
+                    "visible": false
+                },
+                {
+                    "class": "rx-data-bit",
+                    "sample": 47309,
+                    "text": "0",
+                    "visible": false
+                },
+                {
+                    "class": "rx-data-bit",
+                    "sample": 47526,
+                    "text": "0",
+                    "visible": false
+                },
+                {
+                    "class": "rx-start",
+                    "sample": 32769,
+                    "text": "Start bit",
+                    "visible": true
+                },
+                {
+                    "class": "rx-data",
+                    "sample": 32986,
+                    "text": "4C",
+                    "visible": true
+                },
+                {
+                    "class": "rx-stop",
+                    "sample": 34722,
+                    "text": "Stop bit",
+                    "visible": true
+                },
+                {
+                    "class": "rx-start",
+                    "sample": 34939,
+                    "text": "Start bit",
+                    "visible": true
+                },
+                {
+                    "class": "rx-data",
+                    "sample": 35156,
+                    "text": "41",
+                    "visible": true
+                },
+                {
+                    "class": "rx-stop",
+                    "sample": 36892,
+                    "text": "Stop bit",
+                    "visible": true
+                },
+                {
+                    "class": "rx-start",
+                    "sample": 37109,
+                    "text": "Start bit",
+                    "visible": true
+                },
+                {
+                    "class": "rx-data",
+                    "sample": 37326,
+                    "text": "31",
+                    "visible": true
+                },
+                {
+                    "class": "rx-stop",
+                    "sample": 39062,
+                    "text": "Stop bit",
+                    "visible": true
+                },
+                {
+                    "class": "rx-start",
+                    "sample": 39279,
+                    "text": "Start bit",
+                    "visible": true
+                },
+                {
+                    "class": "rx-data",
+                    "sample": 39496,
+                    "text": "32",
+                    "visible": true
+                },
+                {
+                    "class": "rx-stop",
+                    "sample": 41232,
+                    "text": "Stop bit",
+                    "visible": true
+                },
+                {
+                    "class": "rx-start",
+                    "sample": 41449,
+                    "text": "Start bit",
+                    "visible": true
+                },
+                {
+                    "class": "rx-data",
+                    "sample": 41666,
+                    "text": "33",
+                    "visible": true
+                },
+                {
+                    "class": "rx-stop",
+                    "sample": 43402,
+                    "text": "Stop bit",
+                    "visible": true
+                },
+                {
+                    "class": "rx-start",
+                    "sample": 43619,
+                    "text": "Start bit",
+                    "visible": true
+                },
+                {
+                    "class": "rx-data",
+                    "sample": 43836,
+                    "text": "34",
+                    "visible": true
+                },
+                {
+                    "class": "rx-stop",
+                    "sample": 45572,
+                    "text": "Stop bit",
+                    "visible": true
+                },
+                {
+                    "class": "rx-start",
+                    "sample": 45790,
+                    "text": "Start bit",
+                    "visible": true
+                },
+                {
+                    "class": "rx-data",
+                    "sample": 46007,
+                    "text": "0A",
+                    "visible": true
+                },
+                {
+                    "class": "rx-stop",
+                    "sample": 47743,
+                    "text": "Stop bit",
+                    "visible": true
+                }
+            ],
+            "name": "UART"
+        },
+        {
+            "annotations": [
+                {
+                    "class": "bit",
+                    "sample": 33880,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "bit",
+                    "sample": 34169,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "bit",
+                    "sample": 34458,
+                    "text": "0",
+                    "visible": false
+                },
+                {
+                    "class": "bit",
+                    "sample": 34747,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "bit",
+                    "sample": 35036,
+                    "text": "0",
+                    "visible": false
+                },
+                {
+                    "class": "bit",
+                    "sample": 35325,
+                    "text": "0",
+                    "visible": false
+                },
+                {
+                    "class": "bit",
+                    "sample": 35614,
+                    "text": "0",
+                    "visible": false
+                },
+                {
+                    "class": "bit",
+                    "sample": 35904,
+                    "text": "0",
+                    "visible": false
+                },
+                {
+                    "class": "bit",
+                    "sample": 36484,
+                    "text": "0",
+                    "visible": false
+                },
+                {
+                    "class": "bit",
+                    "sample": 36773,
+                    "text": "0",
+                    "visible": false
+                },
+                {
+                    "class": "bit",
+                    "sample": 37062,
+                    "text": "0",
+                    "visible": false
+                },
+                {
+                    "class": "bit",
+                    "sample": 37351,
+                    "text": "0",
+                    "visible": false
+                },
+                {
+                    "class": "bit",
+                    "sample": 37641,
+                    "text": "0",
+                    "visible": false
+                },
+                {
+                    "class": "bit",
+                    "sample": 37930,
+                    "text": "0",
+                    "visible": false
+                },
+                {
+                    "class": "bit",
+                    "sample": 38219,
+                    "text": "0",
+                    "visible": false
+                },
+                {
+                    "class": "bit",
+                    "sample": 38508,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "bit",
+                    "sample": 39088,
+                    "text": "0",
+                    "visible": false
+                },
+                {
+                    "class": "bit",
+                    "sample": 39607,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "bit",
+                    "sample": 39896,
+                    "text": "0",
+                    "visible": false
+                },
+                {
+                    "class": "bit",
+                    "sample": 40185,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "bit",
+                    "sample": 40474,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "bit",
+                    "sample": 40763,
+                    "text": "0",
+                    "visible": false
+                },
+                {
+                    "class": "bit",
+                    "sample": 41052,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "bit",
+                    "sample": 41341,
+                    "text": "0",
+                    "visible": false
+                },
+                {
+                    "class": "address-write",
+                    "sample": 33880,
+                    "text": "Address write: 68",
+                    "visible": true
+                },
+                {
+                    "class": "start",
+                    "sample": 33589,
+                    "text": "Start",
+                    "visible": true
+                },
+                {
+                    "class": "address-write",
+                    "sample": 35904,
+                    "text": "Write",
+                    "visible": true
+                },
+                {
+                    "class": "ack",
+                    "sample": 36192,
+                    "text": "ACK",
+                    "visible": true
+                },
+                {
+                    "class": "data-write",
+                    "sample": 36484,
+                    "text": "Data write: 01",
+                    "visible": true
+                },
+                {
+                    "class": "ack",
+                    "sample": 38796,
+                    "text": "ACK",
+                    "visible": true
+                },
+                {
+                    "class": "data-write",
+                    "sample": 39088,
+                    "text": "Data write: 5A",
+                    "visible": true
+                },
+                {
+                    "class": "ack",
+                    "sample": 41629,
+                    "text": "ACK",
+                    "visible": true
+                },
+                {
+                    "class": "stop",
+                    "sample": 42060,
+                    "text": "Stop",
+                    "visible": true
+                }
+            ],
+            "name": "I2C"
+        },
+        {
+            "annotations": [
+                {
+                    "class": "miso-bit",
+                    "sample": 43227,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "miso-bit",
+                    "sample": 43252,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "miso-bit",
+                    "sample": 43277,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "miso-bit",
+                    "sample": 43302,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "miso-bit",
+                    "sample": 43327,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "miso-bit",
+                    "sample": 43352,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "miso-bit",
+                    "sample": 43377,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "miso-bit",
+                    "sample": 43402,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "miso-bit",
+                    "sample": 43427,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "miso-bit",
+                    "sample": 43452,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "miso-bit",
+                    "sample": 43477,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "miso-bit",
+                    "sample": 43502,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "miso-bit",
+                    "sample": 43527,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "miso-bit",
+                    "sample": 43552,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "miso-bit",
+                    "sample": 43577,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "miso-bit",
+                    "sample": 43602,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "miso-bit",
+                    "sample": 43627,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "miso-bit",
+                    "sample": 43652,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "miso-bit",
+                    "sample": 43677,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "miso-bit",
+                    "sample": 43702,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "miso-bit",
+                    "sample": 43727,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "miso-bit",
+                    "sample": 43752,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "miso-bit",
+                    "sample": 43777,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "miso-bit",
+                    "sample": 43802,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "miso-bit",
+                    "sample": 43827,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "miso-bit",
+                    "sample": 43852,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "miso-bit",
+                    "sample": 43877,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "miso-bit",
+                    "sample": 43902,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "miso-bit",
+                    "sample": 43927,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "miso-bit",
+                    "sample": 43952,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "miso-bit",
+                    "sample": 43977,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "miso-bit",
+                    "sample": 44002,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "miso-bit",
+                    "sample": 44027,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "miso-bit",
+                    "sample": 44052,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "miso-bit",
+                    "sample": 44077,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "miso-bit",
+                    "sample": 44102,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "miso-bit",
+                    "sample": 44127,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "miso-bit",
+                    "sample": 44152,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "miso-bit",
+                    "sample": 44177,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "miso-bit",
+                    "sample": 44202,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "miso-bit",
+                    "sample": 44227,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "miso-bit",
+                    "sample": 44252,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "miso-bit",
+                    "sample": 44277,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "miso-bit",
+                    "sample": 44302,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "miso-bit",
+                    "sample": 44327,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "miso-bit",
+                    "sample": 44352,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "miso-bit",
+                    "sample": 44377,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "miso-bit",
+                    "sample": 44402,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "miso-bit",
+                    "sample": 44427,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "miso-bit",
+                    "sample": 44452,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "miso-bit",
+                    "sample": 44477,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "miso-bit",
+                    "sample": 44502,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "miso-bit",
+                    "sample": 44527,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "miso-bit",
+                    "sample": 44552,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "miso-bit",
+                    "sample": 44577,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "miso-bit",
+                    "sample": 44602,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "miso-bit",
+                    "sample": 44627,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "miso-bit",
+                    "sample": 44652,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "miso-bit",
+                    "sample": 44677,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "miso-bit",
+                    "sample": 44702,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "miso-bit",
+                    "sample": 44727,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "miso-bit",
+                    "sample": 44752,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "miso-bit",
+                    "sample": 44777,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "miso-bit",
+                    "sample": 44802,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "miso-data",
+                    "sample": 43227,
+                    "text": "FF",
+                    "visible": false
+                },
+                {
+                    "class": "miso-data",
+                    "sample": 43427,
+                    "text": "FF",
+                    "visible": false
+                },
+                {
+                    "class": "miso-data",
+                    "sample": 43627,
+                    "text": "FF",
+                    "visible": false
+                },
+                {
+                    "class": "miso-data",
+                    "sample": 43827,
+                    "text": "FF",
+                    "visible": false
+                },
+                {
+                    "class": "miso-data",
+                    "sample": 44027,
+                    "text": "FF",
+                    "visible": false
+                },
+                {
+                    "class": "miso-data",
+                    "sample": 44227,
+                    "text": "FF",
+                    "visible": false
+                },
+                {
+                    "class": "miso-data",
+                    "sample": 44427,
+                    "text": "FF",
+                    "visible": false
+                },
+                {
+                    "class": "miso-data",
+                    "sample": 44627,
+                    "text": "FF",
+                    "visible": false
+                },
+                {
+                    "class": "miso-transfer",
+                    "sample": 43214,
+                    "text": "FF FF FF FF FF FF FF FF",
+                    "visible": false
+                },
+                {
+                    "class": "mosi-bit",
+                    "sample": 43227,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "mosi-bit",
+                    "sample": 43252,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "mosi-bit",
+                    "sample": 43277,
+                    "text": "0",
+                    "visible": false
+                },
+                {
+                    "class": "mosi-bit",
+                    "sample": 43302,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "mosi-bit",
+                    "sample": 43327,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "mosi-bit",
+                    "sample": 43352,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "mosi-bit",
+                    "sample": 43377,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "mosi-bit",
+                    "sample": 43402,
+                    "text": "0",
+                    "visible": false
+                },
+                {
+                    "class": "mosi-bit",
+                    "sample": 43427,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "mosi-bit",
+                    "sample": 43452,
+                    "text": "0",
+                    "visible": false
+                },
+                {
+                    "class": "mosi-bit",
+                    "sample": 43477,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "mosi-bit",
+                    "sample": 43502,
+                    "text": "0",
+                    "visible": false
+                },
+                {
+                    "class": "mosi-bit",
+                    "sample": 43527,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "mosi-bit",
+                    "sample": 43552,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "mosi-bit",
+                    "sample": 43577,
+                    "text": "0",
+                    "visible": false
+                },
+                {
+                    "class": "mosi-bit",
+                    "sample": 43602,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "mosi-bit",
+                    "sample": 43627,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "mosi-bit",
+                    "sample": 43652,
+                    "text": "0",
+                    "visible": false
+                },
+                {
+                    "class": "mosi-bit",
+                    "sample": 43677,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "mosi-bit",
+                    "sample": 43702,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "mosi-bit",
+                    "sample": 43727,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "mosi-bit",
+                    "sample": 43752,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "mosi-bit",
+                    "sample": 43777,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "mosi-bit",
+                    "sample": 43802,
+                    "text": "0",
+                    "visible": false
+                },
+                {
+                    "class": "mosi-bit",
+                    "sample": 43827,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "mosi-bit",
+                    "sample": 43852,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "mosi-bit",
+                    "sample": 43877,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "mosi-bit",
+                    "sample": 43902,
+                    "text": "0",
+                    "visible": false
+                },
+                {
+                    "class": "mosi-bit",
+                    "sample": 43927,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "mosi-bit",
+                    "sample": 43952,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "mosi-bit",
+                    "sample": 43977,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "mosi-bit",
+                    "sample": 44002,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "mosi-bit",
+                    "sample": 44027,
+                    "text": "0",
+                    "visible": false
+                },
+                {
+                    "class": "mosi-bit",
+                    "sample": 44052,
+                    "text": "0",
+                    "visible": false
+                },
+                {
+                    "class": "mosi-bit",
+                    "sample": 44077,
+                    "text": "0",
+                    "visible": false
+                },
+                {
+                    "class": "mosi-bit",
+                    "sample": 44102,
+                    "text": "0",
+                    "visible": false
+                },
+                {
+                    "class": "mosi-bit",
+                    "sample": 44127,
+                    "text": "0",
+                    "visible": false
+                },
+                {
+                    "class": "mosi-bit",
+                    "sample": 44152,
+                    "text": "0",
+                    "visible": false
+                },
+                {
+                    "class": "mosi-bit",
+                    "sample": 44177,
+                    "text": "0",
+                    "visible": false
+                },
+                {
+                    "class": "mosi-bit",
+                    "sample": 44202,
+                    "text": "0",
+                    "visible": false
+                },
+                {
+                    "class": "mosi-bit",
+                    "sample": 44227,
+                    "text": "0",
+                    "visible": false
+                },
+                {
+                    "class": "mosi-bit",
+                    "sample": 44252,
+                    "text": "0",
+                    "visible": false
+                },
+                {
+                    "class": "mosi-bit",
+                    "sample": 44277,
+                    "text": "0",
+                    "visible": false
+                },
+                {
+                    "class": "mosi-bit",
+                    "sample": 44302,
+                    "text": "0",
+                    "visible": false
+                },
+                {
+                    "class": "mosi-bit",
+                    "sample": 44327,
+                    "text": "0",
+                    "visible": false
+                },
+                {
+                    "class": "mosi-bit",
+                    "sample": 44352,
+                    "text": "0",
+                    "visible": false
+                },
+                {
+                    "class": "mosi-bit",
+                    "sample": 44377,
+                    "text": "0",
+                    "visible": false
+                },
+                {
+                    "class": "mosi-bit",
+                    "sample": 44402,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "mosi-bit",
+                    "sample": 44427,
+                    "text": "0",
+                    "visible": false
+                },
+                {
+                    "class": "mosi-bit",
+                    "sample": 44452,
+                    "text": "0",
+                    "visible": false
+                },
+                {
+                    "class": "mosi-bit",
+                    "sample": 44477,
+                    "text": "0",
+                    "visible": false
+                },
+                {
+                    "class": "mosi-bit",
+                    "sample": 44502,
+                    "text": "0",
+                    "visible": false
+                },
+                {
+                    "class": "mosi-bit",
+                    "sample": 44527,
+                    "text": "0",
+                    "visible": false
+                },
+                {
+                    "class": "mosi-bit",
+                    "sample": 44552,
+                    "text": "0",
+                    "visible": false
+                },
+                {
+                    "class": "mosi-bit",
+                    "sample": 44577,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "mosi-bit",
+                    "sample": 44602,
+                    "text": "0",
+                    "visible": false
+                },
+                {
+                    "class": "mosi-bit",
+                    "sample": 44627,
+                    "text": "0",
+                    "visible": false
+                },
+                {
+                    "class": "mosi-bit",
+                    "sample": 44652,
+                    "text": "0",
+                    "visible": false
+                },
+                {
+                    "class": "mosi-bit",
+                    "sample": 44677,
+                    "text": "0",
+                    "visible": false
+                },
+                {
+                    "class": "mosi-bit",
+                    "sample": 44702,
+                    "text": "0",
+                    "visible": false
+                },
+                {
+                    "class": "mosi-bit",
+                    "sample": 44727,
+                    "text": "0",
+                    "visible": false
+                },
+                {
+                    "class": "mosi-bit",
+                    "sample": 44752,
+                    "text": "0",
+                    "visible": false
+                },
+                {
+                    "class": "mosi-bit",
+                    "sample": 44777,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "mosi-bit",
+                    "sample": 44802,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "mosi-data",
+                    "sample": 43227,
+                    "text": "DE",
+                    "visible": true
+                },
+                {
+                    "class": "mosi-data",
+                    "sample": 43427,
+                    "text": "AD",
+                    "visible": true
+                },
+                {
+                    "class": "mosi-data",
+                    "sample": 43627,
+                    "text": "BE",
+                    "visible": true
+                },
+                {
+                    "class": "mosi-data",
+                    "sample": 43827,
+                    "text": "EF",
+                    "visible": true
+                },
+                {
+                    "class": "mosi-data",
+                    "sample": 44027,
+                    "text": "00",
+                    "visible": true
+                },
+                {
+                    "class": "mosi-data",
+                    "sample": 44227,
+                    "text": "01",
+                    "visible": true
+                },
+                {
+                    "class": "mosi-data",
+                    "sample": 44427,
+                    "text": "02",
+                    "visible": true
+                },
+                {
+                    "class": "mosi-data",
+                    "sample": 44627,
+                    "text": "03",
+                    "visible": true
+                },
+                {
+                    "class": "mosi-transfer",
+                    "sample": 43214,
+                    "text": "DE AD BE EF 00 01 02 03",
+                    "visible": false
+                }
+            ],
+            "name": "SPI"
+        },
+        {
+            "annotations": [
+                {
+                    "class": "bit",
+                    "sample": 31600,
+                    "text": "0",
+                    "visible": false
+                },
+                {
+                    "class": "bit",
+                    "sample": 31700,
+                    "text": "0",
+                    "visible": false
+                },
+                {
+                    "class": "bit",
+                    "sample": 31800,
+                    "text": "0",
+                    "visible": false
+                },
+                {
+                    "class": "bit",
+                    "sample": 31900,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "bit",
+                    "sample": 32000,
+                    "text": "0",
+                    "visible": false
+                },
+                {
+                    "class": "bit",
+                    "sample": 32100,
+                    "text": "0",
+                    "visible": false
+                },
+                {
+                    "class": "bit",
+                    "sample": 32200,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "bit",
+                    "sample": 32300,
+                    "text": "0",
+                    "visible": false
+                },
+                {
+                    "class": "bit",
+                    "sample": 32400,
+                    "text": "0",
+                    "visible": false
+                },
+                {
+                    "class": "bit",
+                    "sample": 32500,
+                    "text": "0",
+                    "visible": false
+                },
+                {
+                    "class": "bit",
+                    "sample": 32600,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "bit",
+                    "sample": 32700,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "bit",
+                    "sample": 32800,
+                    "text": "0",
+                    "visible": false
+                },
+                {
+                    "class": "bit",
+                    "sample": 32900,
+                    "text": "0",
+                    "visible": false
+                },
+                {
+                    "class": "bit",
+                    "sample": 33000,
+                    "text": "0",
+                    "visible": false
+                },
+                {
+                    "class": "bit",
+                    "sample": 33100,
+                    "text": "0",
+                    "visible": false
+                },
+                {
+                    "class": "bit",
+                    "sample": 33200,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "bit",
+                    "sample": 33300,
+                    "text": "0",
+                    "visible": false
+                },
+                {
+                    "class": "bit",
+                    "sample": 33400,
+                    "text": "0",
+                    "visible": false
+                },
+                {
+                    "class": "bit",
+                    "sample": 33500,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "bit",
+                    "sample": 33600,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "bit",
+                    "sample": 33700,
+                    "text": "0",
+                    "visible": false
+                },
+                {
+                    "class": "bit",
+                    "sample": 33800,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "bit",
+                    "sample": 33900,
+                    "text": "0",
+                    "visible": false
+                },
+                {
+                    "class": "bit",
+                    "sample": 34000,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "bit",
+                    "sample": 34100,
+                    "text": "0",
+                    "visible": false
+                },
+                {
+                    "class": "bit",
+                    "sample": 34200,
+                    "text": "0",
+                    "visible": false
+                },
+                {
+                    "class": "bit",
+                    "sample": 34300,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "bit",
+                    "sample": 34400,
+                    "text": "0",
+                    "visible": false
+                },
+                {
+                    "class": "bit",
+                    "sample": 34500,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "bit",
+                    "sample": 34600,
+                    "text": "0",
+                    "visible": false
+                },
+                {
+                    "class": "bit",
+                    "sample": 34700,
+                    "text": "0",
+                    "visible": false
+                },
+                {
+                    "class": "bit",
+                    "sample": 34800,
+                    "text": "0",
+                    "visible": false
+                },
+                {
+                    "class": "bit",
+                    "sample": 34900,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "bit",
+                    "sample": 35000,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "bit",
+                    "sample": 35100,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "bit",
+                    "sample": 35200,
+                    "text": "0",
+                    "visible": false
+                },
+                {
+                    "class": "bit",
+                    "sample": 35300,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "bit",
+                    "sample": 35400,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "bit",
+                    "sample": 35500,
+                    "text": "0",
+                    "visible": false
+                },
+                {
+                    "class": "bit",
+                    "sample": 35600,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "bit",
+                    "sample": 35700,
+                    "text": "0",
+                    "visible": false
+                },
+                {
+                    "class": "bit",
+                    "sample": 35800,
+                    "text": "0",
+                    "visible": false
+                },
+                {
+                    "class": "bit",
+                    "sample": 35900,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "bit",
+                    "sample": 36000,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "bit",
+                    "sample": 36100,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "bit",
+                    "sample": 36200,
+                    "text": "0",
+                    "visible": false
+                },
+                {
+                    "class": "bit",
+                    "sample": 36300,
+                    "text": "0",
+                    "visible": false
+                },
+                {
+                    "class": "bit",
+                    "sample": 36400,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "bit",
+                    "sample": 36500,
+                    "text": "0",
+                    "visible": false
+                },
+                {
+                    "class": "bit",
+                    "sample": 36600,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "bit",
+                    "sample": 36700,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "bit",
+                    "sample": 36800,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "bit",
+                    "sample": 36900,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "bit",
+                    "sample": 37000,
+                    "text": "0",
+                    "visible": false
+                },
+                {
+                    "class": "bit",
+                    "sample": 37100,
+                    "text": "0",
+                    "visible": false
+                },
+                {
+                    "class": "bit",
+                    "sample": 37200,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "bit",
+                    "sample": 37300,
+                    "text": "0",
+                    "visible": false
+                },
+                {
+                    "class": "bit",
+                    "sample": 37400,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "bit",
+                    "sample": 37500,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "bit",
+                    "sample": 37600,
+                    "text": "0",
+                    "visible": false
+                },
+                {
+                    "class": "bit",
+                    "sample": 37700,
+                    "text": "0",
+                    "visible": false
+                },
+                {
+                    "class": "bit",
+                    "sample": 37800,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "bit",
+                    "sample": 37900,
+                    "text": "0",
+                    "visible": false
+                },
+                {
+                    "class": "bit",
+                    "sample": 38000,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "bit",
+                    "sample": 38100,
+                    "text": "0",
+                    "visible": false
+                },
+                {
+                    "class": "bit",
+                    "sample": 38200,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "bit",
+                    "sample": 38300,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "bit",
+                    "sample": 38400,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "bit",
+                    "sample": 38500,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "bit",
+                    "sample": 38600,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "bit",
+                    "sample": 38700,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "bit",
+                    "sample": 38800,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "bit",
+                    "sample": 38900,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "bit",
+                    "sample": 39000,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "bit",
+                    "sample": 39100,
+                    "text": "1",
+                    "visible": false
+                },
+                {
+                    "class": "sof",
+                    "sample": 31600,
+                    "text": "Start of frame",
+                    "visible": true
+                },
+                {
+                    "class": "id",
+                    "sample": 31700,
+                    "text": "Identifier: 291 (0x123)",
+                    "visible": true
+                },
+                {
+                    "class": "rtr",
+                    "sample": 32800,
+                    "text": "Remote transmission request: data frame",
+                    "visible": true
+                },
+                {
+                    "class": "ide",
+                    "sample": 32900,
+                    "text": "Identifier extension bit: standard frame",
+                    "visible": true
+                },
+                {
+                    "class": "reserved-bit",
+                    "sample": 33000,
+                    "text": "Reserved bit 0: 0",
+                    "visible": true
+                },
+                {
+                    "class": "dlc",
+                    "sample": 33100,
+                    "text": "Data length code: 4",
+                    "visible": true
+                },
+                {
+                    "class": "data",
+                    "sample": 33500,
+                    "text": "Data byte 0: 0xd4",
+                    "visible": true
+                },
+                {
+                    "class": "data",
+                    "sample": 34300,
+                    "text": "Data byte 1: 0xa3",
+                    "visible": true
+                },
+                {
+                    "class": "data",
+                    "sample": 35100,
+                    "text": "Data byte 2: 0xb4",
+                    "visible": true
+                },
+                {
+                    "class": "data",
+                    "sample": 35900,
+                    "text": "Data byte 3: 0xe5",
+                    "visible": true
+                },
+                {
+                    "class": "crc-sequence",
+                    "sample": 36700,
+                    "text": "CRC-15 sequence: 0x72ca",
+                    "visible": true
+                },
+                {
+                    "class": "crc-delimiter",
+                    "sample": 38200,
+                    "text": "CRC delimiter: 1",
+                    "visible": true
+                },
+                {
+                    "class": "ack-slot",
+                    "sample": 38300,
+                    "text": "ACK slot: NACK",
+                    "visible": true
+                },
+                {
+                    "class": "ack-delimiter",
+                    "sample": 38400,
+                    "text": "ACK delimiter: 1",
+                    "visible": true
+                },
+                {
+                    "class": "eof",
+                    "sample": 38500,
+                    "text": "End of frame",
+                    "visible": true
+                }
+            ],
+            "name": "CAN"
+        }
+    ],
+    "device": "RP2350 Pico 2 / 2 W Logic Analyzer",
+    "device_config": {
+        "pretrigger": 0.5,
+        "samplerate": 25000000,
+        "samples": 65536,
+        "trigger_slope": "falling",
+        "trigger_source": "CH0"
+    },
+    "screenshot_saved": true,
+    "session": "Session 1",
+    "toolbar_samplerate": 25000000,
+    "toolbar_samples": 65536
+}

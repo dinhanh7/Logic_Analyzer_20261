@@ -1,0 +1,1221 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>/tmp/la-size/carrier/pico2_carrier.kicad_sch</source>
+    <date>2026-12-03T10:52:19</date>
+    <tool>Eeschema 10.0.8-10.0.8~ubuntu22.04.1</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title>Pico 2 Carrier - Split A10.5 FRONT</title>
+        <company>Logic Analyzer 2026.1</company>
+        <rev>A10.5 FRONT</rev>
+        <date/>
+        <source>pico2_carrier.kicad_sch</source>
+        <comment number="1" value="Engineering review - see README for module mapping and validation limits"/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="C9">
+      <value>10u / 16V</value>
+      <footprint>Capacitor_THT:CP_Radial_D5.0mm_P2.00mm</footprint>
+      <fields>
+        <field name="Design_note">Observe polarity</field>
+        <field name="Footprint">Capacitor_THT:CP_Radial_D5.0mm_P2.00mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C_Polarized" description="Polarized capacitor"/>
+      <property name="Design_note" value="Observe polarity"/>
+      <property name="Sheetname" value="pico2_carrier"/>
+      <property name="Sheetfile" value="pico2_carrier.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="CP_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>312a9e57-7c15-465b-80ed-76a7ebb7c436</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C10">
+      <value>10u / 16V</value>
+      <footprint>Capacitor_THT:CP_Radial_D5.0mm_P2.00mm</footprint>
+      <fields>
+        <field name="Design_note">Observe polarity at TFT supply</field>
+        <field name="Footprint">Capacitor_THT:CP_Radial_D5.0mm_P2.00mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C_Polarized" description="Polarized capacitor"/>
+      <property name="Design_note" value="Observe polarity at TFT supply"/>
+      <property name="Sheetname" value="pico2_carrier"/>
+      <property name="Sheetfile" value="pico2_carrier.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="CP_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>3f86cd9a-6ea1-4182-b791-262c56b76830</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D17">
+      <value>PWR</value>
+      <footprint>LED_THT:LED_D3.0mm</footprint>
+      <fields>
+        <field name="Design_note"/>
+        <field name="Footprint">LED_THT:LED_D3.0mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="LogicAnalyzer" part="LED" description="Light emitting diode"/>
+      <property name="Design_note" value=""/>
+      <property name="Sheetname" value="pico2_carrier"/>
+      <property name="Sheetfile" value="pico2_carrier.kicad_sch"/>
+      <property name="ki_keywords" value="LED diode"/>
+      <property name="ki_fp_filters" value="LED* LED_SMD:* LED_THT:*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f2c7761b-2691-4b89-bd02-674c98245eca</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D18">
+      <value>STATUS</value>
+      <footprint>LED_THT:LED_D3.0mm</footprint>
+      <fields>
+        <field name="Design_note"/>
+        <field name="Footprint">LED_THT:LED_D3.0mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="LogicAnalyzer" part="LED" description="Light emitting diode"/>
+      <property name="Design_note" value=""/>
+      <property name="Sheetname" value="pico2_carrier"/>
+      <property name="Sheetfile" value="pico2_carrier.kicad_sch"/>
+      <property name="ki_keywords" value="LED diode"/>
+      <property name="ki_fp_filters" value="LED* LED_SMD:* LED_THT:*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1e01bafe-d125-48e1-9d15-35adc1750f18</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="F1">
+      <value>MF-R010</value>
+      <footprint>LogicAnalyzer:PTC_MF-R010_P5.08mm</footprint>
+      <fields>
+        <field name="Footprint">LogicAnalyzer:PTC_MF-R010_P5.08mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="Polyfuse" description="Resettable fuse, polymeric positive temperature coefficient"/>
+      <property name="Sheetname" value="pico2_carrier"/>
+      <property name="Sheetfile" value="pico2_carrier.kicad_sch"/>
+      <property name="ki_keywords" value="resettable fuse PTC PPTC polyfuse polyswitch"/>
+      <property name="ki_fp_filters" value="*polyfuse* *PTC*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d197941e-bacf-487d-99ff-4928641f3145</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="F2">
+      <value>MF-R010</value>
+      <footprint>LogicAnalyzer:PTC_MF-R010_P5.08mm</footprint>
+      <fields>
+        <field name="Footprint">LogicAnalyzer:PTC_MF-R010_P5.08mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="Polyfuse" description="Resettable fuse, polymeric positive temperature coefficient"/>
+      <property name="Sheetname" value="pico2_carrier"/>
+      <property name="Sheetfile" value="pico2_carrier.kicad_sch"/>
+      <property name="ki_keywords" value="resettable fuse PTC PPTC polyfuse polyswitch"/>
+      <property name="ki_fp_filters" value="*polyfuse* *PTC*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>6cdfc385-e548-4729-a4a8-b86cedab245a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="H2">
+      <value>M3 / 3.2mm</value>
+      <footprint>LogicAnalyzer:Hole_M3</footprint>
+      <fields>
+        <field name="Design_note"/>
+        <field name="Footprint">LogicAnalyzer:Hole_M3</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="LogicAnalyzer" part="MountingHole" description="Mounting Hole without connection"/>
+      <property name="Design_note" value=""/>
+      <property name="Sheetname" value="pico2_carrier"/>
+      <property name="Sheetfile" value="pico2_carrier.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="ki_keywords" value="mounting hole"/>
+      <property name="ki_fp_filters" value="MountingHole*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>21feafe1-1c1a-475f-8a84-ed348d374af2</tstamps>
+      <units>
+        <unit name="A">
+          <pins/>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="H4">
+      <value>M3 / 3.2mm</value>
+      <footprint>LogicAnalyzer:Hole_M3</footprint>
+      <fields>
+        <field name="Design_note"/>
+        <field name="Footprint">LogicAnalyzer:Hole_M3</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="LogicAnalyzer" part="MountingHole" description="Mounting Hole without connection"/>
+      <property name="Design_note" value=""/>
+      <property name="Sheetname" value="pico2_carrier"/>
+      <property name="Sheetfile" value="pico2_carrier.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="ki_keywords" value="mounting hole"/>
+      <property name="ki_fp_filters" value="MountingHole*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>eec6c09d-1401-42ac-949e-3b1bac37bb9c</tstamps>
+      <units>
+        <unit name="A">
+          <pins/>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="H5">
+      <value>M3 / 3.2mm</value>
+      <footprint>LogicAnalyzer:Hole_M3</footprint>
+      <fields>
+        <field name="Design_note"/>
+        <field name="Footprint">LogicAnalyzer:Hole_M3</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="LogicAnalyzer" part="MountingHole" description="Mounting Hole without connection"/>
+      <property name="Design_note" value=""/>
+      <property name="Sheetname" value="pico2_carrier"/>
+      <property name="Sheetfile" value="pico2_carrier.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="ki_keywords" value="mounting hole"/>
+      <property name="ki_fp_filters" value="MountingHole*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>02599afa-9ac9-48d5-be56-5ca04c292306</tstamps>
+      <units>
+        <unit name="A">
+          <pins/>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="H6">
+      <value>M3 / 3.2mm</value>
+      <footprint>LogicAnalyzer:Hole_M3</footprint>
+      <fields>
+        <field name="Design_note"/>
+        <field name="Footprint">LogicAnalyzer:Hole_M3</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="LogicAnalyzer" part="MountingHole" description="Mounting Hole without connection"/>
+      <property name="Design_note" value=""/>
+      <property name="Sheetname" value="pico2_carrier"/>
+      <property name="Sheetfile" value="pico2_carrier.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="ki_keywords" value="mounting hole"/>
+      <property name="ki_fp_filters" value="MountingHole*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7f10dc22-2d70-4605-ba21-f28150374d53</tstamps>
+      <units>
+        <unit name="A">
+          <pins/>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J2">
+      <value>TFT SOCKET / 3V3 ONLY</value>
+      <footprint>LogicAnalyzer:TFT_Socket_1x08</footprint>
+      <fields>
+        <field name="Design_note">Generic labeled cable header. Verify actual TFT pin order before wiring. No MISO.</field>
+        <field name="Footprint">LogicAnalyzer:TFT_Socket_1x08</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="LogicAnalyzer" part="Conn_01x08" description="Generic connector, single row, 01x08, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <property name="Design_note" value="Generic labeled cable header. Verify actual TFT pin order before wiring. No MISO."/>
+      <property name="Sheetname" value="pico2_carrier"/>
+      <property name="Sheetfile" value="pico2_carrier.kicad_sch"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector*:*_1x??_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7dfc702b-ab39-4387-9c9f-2596b9cfcca1</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J4">
+      <value>CARRIER IN XH11</value>
+      <footprint>LogicAnalyzer:JST_XH_B11B-XH-A_1x11_P2.50mm_Vertical</footprint>
+      <fields>
+        <field name="Footprint">LogicAnalyzer:JST_XH_B11B-XH-A_1x11_P2.50mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="LogicAnalyzer" part="Conn_01x11" description="Generic connector, single row, 01x11, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <property name="Sheetname" value="pico2_carrier"/>
+      <property name="Sheetfile" value="pico2_carrier.kicad_sch"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector*:*_1x??_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>cb5d0c2c-c108-49c3-b3c2-b310d9cbfecd</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="9"/>
+            <pin num="10"/>
+            <pin num="11"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Q1">
+      <value>2N3904BU</value>
+      <footprint>Package_TO_SOT_THT:TO-92_Inline_Wide</footprint>
+      <fields>
+        <field name="Design_note">onsemi TO-92: E1 B2 C3</field>
+        <field name="Footprint">Package_TO_SOT_THT:TO-92_Inline_Wide</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="LogicAnalyzer" part="Q_NPN_EBC" description="NPN transistor, base/emitter/collector"/>
+      <property name="Design_note" value="onsemi TO-92: E1 B2 C3"/>
+      <property name="Sheetname" value="pico2_carrier"/>
+      <property name="Sheetfile" value="pico2_carrier.kicad_sch"/>
+      <property name="ki_keywords" value="BJT"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>bf3e7d80-d0b5-49fc-b4d3-c061e88de51d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Q2">
+      <value>2N3906BU</value>
+      <footprint>Package_TO_SOT_THT:TO-92_Inline_Wide</footprint>
+      <fields>
+        <field name="Design_note">onsemi TO-92: E1 B2 C3</field>
+        <field name="Footprint">Package_TO_SOT_THT:TO-92_Inline_Wide</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="LogicAnalyzer" part="Q_PNP_EBC" description="PNP transistor, base/emitter/collector"/>
+      <property name="Design_note" value="onsemi TO-92: E1 B2 C3"/>
+      <property name="Sheetname" value="pico2_carrier"/>
+      <property name="Sheetfile" value="pico2_carrier.kicad_sch"/>
+      <property name="ki_keywords" value="BJT"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8f13371b-fc20-4ccb-b5c8-ba99f96b290b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R41">
+      <value>1k</value>
+      <footprint>Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal</footprint>
+      <fields>
+        <field name="Design_note"/>
+        <field name="Footprint">Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="LogicAnalyzer" part="R" description="Resistor"/>
+      <property name="Design_note" value=""/>
+      <property name="Sheetname" value="pico2_carrier"/>
+      <property name="Sheetfile" value="pico2_carrier.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0508b0cb-6ccf-42d6-8269-252a17dd187b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R42">
+      <value>1k</value>
+      <footprint>Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal</footprint>
+      <fields>
+        <field name="Design_note"/>
+        <field name="Footprint">Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="LogicAnalyzer" part="R" description="Resistor"/>
+      <property name="Design_note" value=""/>
+      <property name="Sheetname" value="pico2_carrier"/>
+      <property name="Sheetfile" value="pico2_carrier.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a6b73caa-344b-45b8-ab38-e829af2a9808</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R43">
+      <value>4k7</value>
+      <footprint>Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal</footprint>
+      <fields>
+        <field name="Design_note"/>
+        <field name="Footprint">Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="LogicAnalyzer" part="R" description="Resistor"/>
+      <property name="Design_note" value=""/>
+      <property name="Sheetname" value="pico2_carrier"/>
+      <property name="Sheetfile" value="pico2_carrier.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8e67a118-55dc-434c-ae98-f6e4ad44e9eb</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R44">
+      <value>47k</value>
+      <footprint>Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal</footprint>
+      <fields>
+        <field name="Design_note"/>
+        <field name="Footprint">Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="LogicAnalyzer" part="R" description="Resistor"/>
+      <property name="Design_note" value=""/>
+      <property name="Sheetname" value="pico2_carrier"/>
+      <property name="Sheetfile" value="pico2_carrier.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b5b945ae-7869-4273-b88e-8d87da9792ff</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R45">
+      <value>4k7</value>
+      <footprint>Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal</footprint>
+      <fields>
+        <field name="Design_note"/>
+        <field name="Footprint">Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="LogicAnalyzer" part="R" description="Resistor"/>
+      <property name="Design_note" value=""/>
+      <property name="Sheetname" value="pico2_carrier"/>
+      <property name="Sheetfile" value="pico2_carrier.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>4a1d038f-3475-4f7e-a520-2bd248cf1978</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R46">
+      <value>47k</value>
+      <footprint>Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal</footprint>
+      <fields>
+        <field name="Design_note"/>
+        <field name="Footprint">Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="LogicAnalyzer" part="R" description="Resistor"/>
+      <property name="Design_note" value=""/>
+      <property name="Sheetname" value="pico2_carrier"/>
+      <property name="Sheetfile" value="pico2_carrier.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a2e0d38d-1f81-432c-9f12-d69af2ea62c2</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R47">
+      <value>100R</value>
+      <footprint>Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal</footprint>
+      <fields>
+        <field name="Design_note"/>
+        <field name="Footprint">Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="LogicAnalyzer" part="R" description="Resistor"/>
+      <property name="Design_note" value=""/>
+      <property name="Sheetname" value="pico2_carrier"/>
+      <property name="Sheetfile" value="pico2_carrier.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>68f977ea-b9ac-4eda-b8ba-a5ff4e043c8b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R48">
+      <value>100k</value>
+      <footprint>Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal</footprint>
+      <fields>
+        <field name="Design_note"/>
+        <field name="Footprint">Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="LogicAnalyzer" part="R" description="Resistor"/>
+      <property name="Design_note" value=""/>
+      <property name="Sheetname" value="pico2_carrier"/>
+      <property name="Sheetfile" value="pico2_carrier.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>efa6be43-e2eb-40b1-ba80-155d47366c8a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="SW1">
+      <value>UP</value>
+      <footprint>LogicAnalyzer:SW_6mm</footprint>
+      <fields>
+        <field name="Design_note"/>
+        <field name="Footprint">LogicAnalyzer:SW_6mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="LogicAnalyzer" part="SW_Push" description="Push button switch, generic, two pins"/>
+      <property name="Design_note" value=""/>
+      <property name="Sheetname" value="pico2_carrier"/>
+      <property name="Sheetfile" value="pico2_carrier.kicad_sch"/>
+      <property name="ki_keywords" value="switch normally-open pushbutton push-button"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0fb78b38-2db4-40a0-a94e-6accff9a27f1</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="SW2">
+      <value>DOWN</value>
+      <footprint>LogicAnalyzer:SW_6mm</footprint>
+      <fields>
+        <field name="Design_note"/>
+        <field name="Footprint">LogicAnalyzer:SW_6mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="LogicAnalyzer" part="SW_Push" description="Push button switch, generic, two pins"/>
+      <property name="Design_note" value=""/>
+      <property name="Sheetname" value="pico2_carrier"/>
+      <property name="Sheetfile" value="pico2_carrier.kicad_sch"/>
+      <property name="ki_keywords" value="switch normally-open pushbutton push-button"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>43c8448c-aa9e-41a1-8366-db9cf995b8fc</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="SW3">
+      <value>OK</value>
+      <footprint>LogicAnalyzer:SW_6mm</footprint>
+      <fields>
+        <field name="Design_note"/>
+        <field name="Footprint">LogicAnalyzer:SW_6mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="LogicAnalyzer" part="SW_Push" description="Push button switch, generic, two pins"/>
+      <property name="Design_note" value=""/>
+      <property name="Sheetname" value="pico2_carrier"/>
+      <property name="Sheetfile" value="pico2_carrier.kicad_sch"/>
+      <property name="ki_keywords" value="switch normally-open pushbutton push-button"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1f39d11c-6841-4180-afff-be52e7a7eaf4</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="SW4">
+      <value>BACK</value>
+      <footprint>LogicAnalyzer:SW_6mm</footprint>
+      <fields>
+        <field name="Design_note"/>
+        <field name="Footprint">LogicAnalyzer:SW_6mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="LogicAnalyzer" part="SW_Push" description="Push button switch, generic, two pins"/>
+      <property name="Design_note" value=""/>
+      <property name="Sheetname" value="pico2_carrier"/>
+      <property name="Sheetfile" value="pico2_carrier.kicad_sch"/>
+      <property name="ki_keywords" value="switch normally-open pushbutton push-button"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e9906f18-2b5f-471f-a06b-4ae479601c85</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="SW5">
+      <value>RESET</value>
+      <footprint>LogicAnalyzer:SW_SPST_Omron_B3F-315x_Angled</footprint>
+      <fields>
+        <field name="Design_note"/>
+        <field name="Footprint">LogicAnalyzer:SW_SPST_Omron_B3F-315x_Angled</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="LogicAnalyzer" part="SW_Push" description="Push button switch, generic, two pins"/>
+      <property name="Design_note" value=""/>
+      <property name="Sheetname" value="pico2_carrier"/>
+      <property name="Sheetfile" value="pico2_carrier.kicad_sch"/>
+      <property name="ki_keywords" value="switch normally-open pushbutton push-button"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>23a9298a-c128-43cd-9472-5c7f0cd476c5</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U9">
+      <value>Pico 2 + 2x female 1x20</value>
+      <footprint>LogicAnalyzer:Pico2_Sockets</footprint>
+      <datasheet>https://datasheets.raspberrypi.com/pico/pico-2-datasheet.pdf</datasheet>
+      <fields>
+        <field name="Design_note">Fit two female 1x20 2.54mm sockets, row spacing 17.78mm; USB and regulator are on the plug-in Pico 2.</field>
+        <field name="Footprint">LogicAnalyzer:Pico2_Sockets</field>
+        <field name="Datasheet">https://datasheets.raspberrypi.com/pico/pico-2-datasheet.pdf</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="LogicAnalyzer" part="Pico2_SOCKET" description=""/>
+      <property name="Design_note" value="Fit two female 1x20 2.54mm sockets, row spacing 17.78mm; USB and regulator are on the plug-in Pico 2."/>
+      <property name="Sheetname" value="pico2_carrier"/>
+      <property name="Sheetfile" value="pico2_carrier.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b084641d-afba-47f8-aa28-6d8937bd5bf4</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="9"/>
+            <pin num="10"/>
+            <pin num="11"/>
+            <pin num="12"/>
+            <pin num="13"/>
+            <pin num="14"/>
+            <pin num="15"/>
+            <pin num="16"/>
+            <pin num="17"/>
+            <pin num="18"/>
+            <pin num="19"/>
+            <pin num="20"/>
+            <pin num="40"/>
+            <pin num="39"/>
+            <pin num="38"/>
+            <pin num="37"/>
+            <pin num="36"/>
+            <pin num="35"/>
+            <pin num="34"/>
+            <pin num="33"/>
+            <pin num="32"/>
+            <pin num="31"/>
+            <pin num="30"/>
+            <pin num="29"/>
+            <pin num="28"/>
+            <pin num="27"/>
+            <pin num="26"/>
+            <pin num="25"/>
+            <pin num="24"/>
+            <pin num="23"/>
+            <pin num="22"/>
+            <pin num="21"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="Device" part="C_Polarized">
+      <description>Polarized capacitor</description>
+      <footprints>
+        <fp>CP_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">C_Polarized</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Polarized capacitor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="Polyfuse">
+      <description>Resettable fuse, polymeric positive temperature coefficient</description>
+      <footprints>
+        <fp>*polyfuse*</fp>
+        <fp>*PTC*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">F</field>
+        <field name="Value">Polyfuse</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Resettable fuse, polymeric positive temperature coefficient</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="LogicAnalyzer" part="Conn_01x08">
+      <description>Generic connector, single row, 01x08, script generated (kicad-library-utils/schlib/autogen/connector/)</description>
+      <footprints>
+        <fp>Connector*:*_1x??_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">Conn_01x08</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Generic connector, single row, 01x08, script generated (kicad-library-utils/schlib/autogen/connector/)</field>
+      </fields>
+      <pins>
+        <pin num="1" name="Pin_1" type="passive"/>
+        <pin num="2" name="Pin_2" type="passive"/>
+        <pin num="3" name="Pin_3" type="passive"/>
+        <pin num="4" name="Pin_4" type="passive"/>
+        <pin num="5" name="Pin_5" type="passive"/>
+        <pin num="6" name="Pin_6" type="passive"/>
+        <pin num="7" name="Pin_7" type="passive"/>
+        <pin num="8" name="Pin_8" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="LogicAnalyzer" part="Conn_01x11">
+      <description>Generic connector, single row, 01x11, script generated (kicad-library-utils/schlib/autogen/connector/)</description>
+      <footprints>
+        <fp>Connector*:*_1x??_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">Conn_01x11</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Generic connector, single row, 01x11, script generated (kicad-library-utils/schlib/autogen/connector/)</field>
+      </fields>
+      <pins>
+        <pin num="1" name="Pin_1" type="passive"/>
+        <pin num="2" name="Pin_2" type="passive"/>
+        <pin num="3" name="Pin_3" type="passive"/>
+        <pin num="4" name="Pin_4" type="passive"/>
+        <pin num="5" name="Pin_5" type="passive"/>
+        <pin num="6" name="Pin_6" type="passive"/>
+        <pin num="7" name="Pin_7" type="passive"/>
+        <pin num="8" name="Pin_8" type="passive"/>
+        <pin num="9" name="Pin_9" type="passive"/>
+        <pin num="10" name="Pin_10" type="passive"/>
+        <pin num="11" name="Pin" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="LogicAnalyzer" part="LED">
+      <description>Light emitting diode</description>
+      <footprints>
+        <fp>LED*</fp>
+        <fp>LED_SMD:*</fp>
+        <fp>LED_THT:*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">LED</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Light emitting diode</field>
+        <field name="Sim.Pins">1=K 2=A</field>
+      </fields>
+      <pins>
+        <pin num="1" name="K" type="passive"/>
+        <pin num="2" name="A" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="LogicAnalyzer" part="MountingHole">
+      <description>Mounting Hole without connection</description>
+      <footprints>
+        <fp>MountingHole*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">H</field>
+        <field name="Value">MountingHole</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Mounting Hole without connection</field>
+      </fields>
+    </libpart>
+    <libpart lib="LogicAnalyzer" part="Pico2_SOCKET">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">Pico 2 socketed</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="GP0" type="bidirectional"/>
+        <pin num="2" name="GP1" type="bidirectional"/>
+        <pin num="3" name="GND" type="power_out"/>
+        <pin num="4" name="GP2" type="bidirectional"/>
+        <pin num="5" name="GP3" type="bidirectional"/>
+        <pin num="6" name="GP4" type="bidirectional"/>
+        <pin num="7" name="GP5" type="bidirectional"/>
+        <pin num="8" name="GND" type="passive"/>
+        <pin num="9" name="GP6" type="bidirectional"/>
+        <pin num="10" name="GP7" type="bidirectional"/>
+        <pin num="11" name="GP8" type="bidirectional"/>
+        <pin num="12" name="GP9" type="bidirectional"/>
+        <pin num="13" name="GND" type="passive"/>
+        <pin num="14" name="GP10" type="bidirectional"/>
+        <pin num="15" name="GP11" type="bidirectional"/>
+        <pin num="16" name="GP12" type="bidirectional"/>
+        <pin num="17" name="GP13" type="bidirectional"/>
+        <pin num="18" name="GND" type="passive"/>
+        <pin num="19" name="GP14" type="bidirectional"/>
+        <pin num="20" name="GP15" type="bidirectional"/>
+        <pin num="21" name="GP16" type="bidirectional"/>
+        <pin num="22" name="GP17" type="bidirectional"/>
+        <pin num="23" name="GND" type="passive"/>
+        <pin num="24" name="GP18" type="bidirectional"/>
+        <pin num="25" name="GP19" type="bidirectional"/>
+        <pin num="26" name="GP20" type="bidirectional"/>
+        <pin num="27" name="GP21" type="bidirectional"/>
+        <pin num="28" name="GND" type="passive"/>
+        <pin num="29" name="GP22" type="bidirectional"/>
+        <pin num="30" name="RUN" type="passive"/>
+        <pin num="31" name="GP26" type="bidirectional"/>
+        <pin num="32" name="GP27" type="bidirectional"/>
+        <pin num="33" name="AGND" type="passive"/>
+        <pin num="34" name="GP28" type="bidirectional"/>
+        <pin num="35" name="ADC_VREF" type="passive"/>
+        <pin num="36" name="3V3_OUT" type="power_out"/>
+        <pin num="37" name="3V3_EN" type="passive"/>
+        <pin num="38" name="GND" type="passive"/>
+        <pin num="39" name="VSYS" type="passive"/>
+        <pin num="40" name="VBUS" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="LogicAnalyzer" part="Q_NPN_EBC">
+      <description>NPN transistor, base/emitter/collector</description>
+      <fields>
+        <field name="Reference">Q</field>
+        <field name="Value">Q_NPN_EBC</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">NPN transistor, base/emitter/collector</field>
+        <field name="Sim.Device">NPN</field>
+        <field name="Sim.Pins">1=B 2=E 3=C</field>
+      </fields>
+      <pins>
+        <pin num="1" name="E" type="passive"/>
+        <pin num="2" name="B" type="input"/>
+        <pin num="3" name="C" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="LogicAnalyzer" part="Q_PNP_EBC">
+      <description>PNP transistor, base/emitter/collector</description>
+      <fields>
+        <field name="Reference">Q</field>
+        <field name="Value">Q_PNP_EBC</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">PNP transistor, base/emitter/collector</field>
+        <field name="Sim.Device">PNP</field>
+        <field name="Sim.Pins">1=B 2=E 3=C</field>
+      </fields>
+      <pins>
+        <pin num="1" name="E" type="passive"/>
+        <pin num="2" name="B" type="input"/>
+        <pin num="3" name="C" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="LogicAnalyzer" part="R">
+      <description>Resistor</description>
+      <footprints>
+        <fp>R_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">R</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="LogicAnalyzer" part="SW_Push">
+      <description>Push button switch, generic, two pins</description>
+      <fields>
+        <field name="Reference">SW</field>
+        <field name="Value">SW_Push</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Push button switch, generic, two pins</field>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="Device">
+      <uri>${KICAD10_SYMBOL_DIR}/Device.kicad_sym</uri>
+    </library>
+    <library logical="LogicAnalyzer">
+      <uri>${KIPRJMOD}/LogicAnalyzer.kicad_sym</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="1" name="/+3V3" class="Power,Default">
+      <node ref="C10" pin="1" pintype="passive"/>
+      <node ref="C9" pin="1" pintype="passive"/>
+      <node ref="F2" pin="1" pintype="passive"/>
+      <node ref="J2" pin="2" pinfunction="Pin_2_2" pintype="passive"/>
+      <node ref="Q2" pin="1" pinfunction="E_1" pintype="passive"/>
+      <node ref="R41" pin="1" pintype="passive"/>
+      <node ref="R46" pin="2" pintype="passive"/>
+      <node ref="U9" pin="36" pinfunction="3V3_OUT_36" pintype="power_out"/>
+    </net>
+    <net code="2" name="/BL_N_BASE" class="Default">
+      <node ref="Q1" pin="2" pinfunction="B_2" pintype="input"/>
+      <node ref="R43" pin="2" pintype="passive"/>
+      <node ref="R44" pin="1" pintype="passive"/>
+    </net>
+    <net code="3" name="/BL_N_COL" class="Default">
+      <node ref="Q1" pin="3" pinfunction="C_3" pintype="passive"/>
+      <node ref="R45" pin="1" pintype="passive"/>
+    </net>
+    <net code="4" name="/BL_PWR" class="Power,Default">
+      <node ref="Q2" pin="3" pinfunction="C_3" pintype="passive"/>
+      <node ref="R47" pin="1" pintype="passive"/>
+    </net>
+    <net code="5" name="/BL_P_BASE" class="Default">
+      <node ref="Q2" pin="2" pinfunction="B_2" pintype="input"/>
+      <node ref="R45" pin="2" pintype="passive"/>
+      <node ref="R46" pin="1" pintype="passive"/>
+    </net>
+    <net code="6" name="/BTN_BACK" class="Default">
+      <node ref="SW4" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U9" pin="29" pinfunction="GP22_29" pintype="bidirectional"/>
+    </net>
+    <net code="7" name="/BTN_DOWN" class="Default">
+      <node ref="SW2" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U9" pin="12" pinfunction="GP9_12" pintype="bidirectional"/>
+    </net>
+    <net code="8" name="/BTN_OK" class="Default">
+      <node ref="SW3" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U9" pin="16" pinfunction="GP12_16" pintype="bidirectional"/>
+    </net>
+    <net code="9" name="/BTN_UP" class="Default">
+      <node ref="SW1" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U9" pin="11" pinfunction="GP8_11" pintype="bidirectional"/>
+    </net>
+    <net code="10" name="/GND" class="Power,Default">
+      <node ref="C10" pin="2" pintype="passive"/>
+      <node ref="C9" pin="2" pintype="passive"/>
+      <node ref="D17" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="D18" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="J2" pin="1" pinfunction="Pin_1_1" pintype="passive"/>
+      <node ref="J4" pin="10" pinfunction="Pin_10_10" pintype="passive"/>
+      <node ref="Q1" pin="1" pinfunction="E_1" pintype="passive"/>
+      <node ref="R44" pin="2" pintype="passive"/>
+      <node ref="R48" pin="2" pintype="passive"/>
+      <node ref="SW1" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="SW2" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="SW3" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="SW4" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="SW5" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U9" pin="13" pinfunction="GND_13" pintype="passive"/>
+      <node ref="U9" pin="18" pinfunction="GND_18" pintype="passive"/>
+      <node ref="U9" pin="23" pinfunction="GND_23" pintype="passive"/>
+      <node ref="U9" pin="28" pinfunction="GND_28" pintype="passive"/>
+      <node ref="U9" pin="3" pinfunction="GND_3" pintype="power_out"/>
+      <node ref="U9" pin="33" pinfunction="AGND_33" pintype="passive"/>
+      <node ref="U9" pin="38" pinfunction="GND_38" pintype="passive"/>
+      <node ref="U9" pin="8" pinfunction="GND_8" pintype="passive"/>
+    </net>
+    <net code="11" name="/LED0_A" class="Default">
+      <node ref="D17" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="R41" pin="2" pintype="passive"/>
+    </net>
+    <net code="12" name="/LED1_A" class="Default">
+      <node ref="D18" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="R42" pin="2" pintype="passive"/>
+    </net>
+    <net code="13" name="/LED_STATUS" class="Default">
+      <node ref="R42" pin="1" pintype="passive"/>
+      <node ref="U9" pin="31" pinfunction="GP26_31" pintype="bidirectional"/>
+    </net>
+    <net code="14" name="/OUT0" class="Default">
+      <node ref="J4" pin="1" pinfunction="Pin_1_1" pintype="passive"/>
+      <node ref="U9" pin="1" pinfunction="GP0_1" pintype="bidirectional"/>
+    </net>
+    <net code="15" name="/OUT1" class="Default">
+      <node ref="J4" pin="2" pinfunction="Pin_2_2" pintype="passive"/>
+      <node ref="U9" pin="2" pinfunction="GP1_2" pintype="bidirectional"/>
+    </net>
+    <net code="16" name="/OUT2" class="Default">
+      <node ref="J4" pin="3" pinfunction="Pin_3_3" pintype="passive"/>
+      <node ref="U9" pin="4" pinfunction="GP2_4" pintype="bidirectional"/>
+    </net>
+    <net code="17" name="/OUT3" class="Default">
+      <node ref="J4" pin="4" pinfunction="Pin_4_4" pintype="passive"/>
+      <node ref="U9" pin="5" pinfunction="GP3_5" pintype="bidirectional"/>
+    </net>
+    <net code="18" name="/OUT4" class="Default">
+      <node ref="J4" pin="5" pinfunction="Pin_5_5" pintype="passive"/>
+      <node ref="U9" pin="6" pinfunction="GP4_6" pintype="bidirectional"/>
+    </net>
+    <net code="19" name="/OUT5" class="Default">
+      <node ref="J4" pin="6" pinfunction="Pin_6_6" pintype="passive"/>
+      <node ref="U9" pin="7" pinfunction="GP5_7" pintype="bidirectional"/>
+    </net>
+    <net code="20" name="/OUT6" class="Default">
+      <node ref="J4" pin="7" pinfunction="Pin_7_7" pintype="passive"/>
+      <node ref="U9" pin="9" pinfunction="GP6_9" pintype="bidirectional"/>
+    </net>
+    <net code="21" name="/OUT7" class="Default">
+      <node ref="J4" pin="8" pinfunction="Pin_8_8" pintype="passive"/>
+      <node ref="U9" pin="10" pinfunction="GP7_10" pintype="bidirectional"/>
+    </net>
+    <net code="22" name="/POD_3V3" class="Power,Default">
+      <node ref="F2" pin="2" pintype="passive"/>
+      <node ref="J4" pin="9" pinfunction="Pin_9_9" pintype="passive"/>
+    </net>
+    <net code="23" name="/RUN" class="Default">
+      <node ref="SW5" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U9" pin="30" pinfunction="RUN_30" pintype="passive"/>
+    </net>
+    <net code="24" name="/TFT_BL" class="Power,Default">
+      <node ref="J2" pin="8" pinfunction="Pin_8_8" pintype="passive"/>
+      <node ref="R47" pin="2" pintype="passive"/>
+      <node ref="R48" pin="1" pintype="passive"/>
+    </net>
+    <net code="25" name="/TFT_BL_CTRL" class="Default">
+      <node ref="R43" pin="1" pintype="passive"/>
+      <node ref="U9" pin="21" pinfunction="GP16_21" pintype="bidirectional"/>
+    </net>
+    <net code="26" name="/TFT_CS" class="Default">
+      <node ref="J2" pin="7" pinfunction="Pin_7_7" pintype="passive"/>
+      <node ref="U9" pin="17" pinfunction="GP13_17" pintype="bidirectional"/>
+    </net>
+    <net code="27" name="/TFT_DC" class="Default">
+      <node ref="J2" pin="6" pinfunction="Pin_6_6" pintype="passive"/>
+      <node ref="U9" pin="19" pinfunction="GP14_19" pintype="bidirectional"/>
+    </net>
+    <net code="28" name="/TFT_MOSI" class="Default">
+      <node ref="J2" pin="4" pinfunction="Pin_4_4" pintype="passive"/>
+      <node ref="U9" pin="15" pinfunction="GP11_15" pintype="bidirectional"/>
+    </net>
+    <net code="29" name="/TFT_RST" class="Default">
+      <node ref="J2" pin="5" pinfunction="Pin_5_5" pintype="passive"/>
+      <node ref="U9" pin="20" pinfunction="GP15_20" pintype="bidirectional"/>
+    </net>
+    <net code="30" name="/TFT_SCK" class="Default">
+      <node ref="J2" pin="3" pinfunction="Pin_3_3" pintype="passive"/>
+      <node ref="U9" pin="14" pinfunction="GP10_14" pintype="bidirectional"/>
+    </net>
+    <net code="31" name="/USB_5V" class="Power,Default">
+      <node ref="F1" pin="2" pintype="passive"/>
+      <node ref="J4" pin="11" pinfunction="Pin_11" pintype="passive"/>
+    </net>
+    <net code="32" name="/VBUS_RAW" class="Power,Default">
+      <node ref="F1" pin="1" pintype="passive"/>
+      <node ref="U9" pin="40" pinfunction="VBUS_40" pintype="passive"/>
+    </net>
+    <net code="33" name="unconnected-(U9-3V3_EN-Pad37)" class="Default">
+      <node ref="U9" pin="37" pinfunction="3V3_EN_37" pintype="passive+no_connect"/>
+    </net>
+    <net code="34" name="unconnected-(U9-ADC_VREF-Pad35)" class="Default">
+      <node ref="U9" pin="35" pinfunction="ADC_VREF_35" pintype="passive+no_connect"/>
+    </net>
+    <net code="35" name="unconnected-(U9-GP17-Pad22)" class="Default">
+      <node ref="U9" pin="22" pinfunction="GP17_22" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="36" name="unconnected-(U9-GP18-Pad24)" class="Default">
+      <node ref="U9" pin="24" pinfunction="GP18_24" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="37" name="unconnected-(U9-GP19-Pad25)" class="Default">
+      <node ref="U9" pin="25" pinfunction="GP19_25" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="38" name="unconnected-(U9-GP20-Pad26)" class="Default">
+      <node ref="U9" pin="26" pinfunction="GP20_26" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="39" name="unconnected-(U9-GP21-Pad27)" class="Default">
+      <node ref="U9" pin="27" pinfunction="GP21_27" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="40" name="unconnected-(U9-GP27-Pad32)" class="Default">
+      <node ref="U9" pin="32" pinfunction="GP27_32" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="41" name="unconnected-(U9-GP28-Pad34)" class="Default">
+      <node ref="U9" pin="34" pinfunction="GP28_34" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="42" name="unconnected-(U9-VSYS-Pad39)" class="Default">
+      <node ref="U9" pin="39" pinfunction="VSYS_39" pintype="passive+no_connect"/>
+    </net>
+  </nets>
+</export>

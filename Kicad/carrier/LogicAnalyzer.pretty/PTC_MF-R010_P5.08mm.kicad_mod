@@ -1,0 +1,10 @@
+(footprint "PTC_MF-R010_P5.08mm"
+ (version 20240108) (generator pcbnew) (layer "F.Cu") (attr through_hole)
+ (property "Reference" "REF**" (at 2.54 -3) (layer "F.SilkS") (effects (font (size 1 1) (thickness 0.15))))
+ (property "Value" "MF-R010" (at 2.54 3) (layer "F.Fab") (effects (font (size 1 1) (thickness 0.15))))
+ (fp_rect (start -1.16 -1.9) (end 6.24 1.9) (stroke (width 0.10) (type default)) (fill none) (layer "F.Fab"))
+ (fp_rect (start -1.45 -2.2) (end 6.53 2.2) (stroke (width 0.05) (type default)) (fill none) (layer "F.CrtYd"))
+ (fp_rect (start -1.23 -1.97) (end 6.31 1.97) (stroke (width 0.12) (type default)) (fill none) (layer "F.SilkS"))
+ (pad "1" thru_hole circle (at 0 0) (size 2 2) (drill 0.9) (layers "*.Cu" "*.Mask"))
+ (pad "2" thru_hole circle (at 5.08 0) (size 2 2) (drill 0.9) (layers "*.Cu" "*.Mask"))
+)

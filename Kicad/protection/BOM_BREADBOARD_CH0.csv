@@ -1,0 +1,17 @@
+Reference,Quantity,Description,MPN or specification,Package,Purchase URL
+U1,1,Octal bus transceiver,SN74LVC245AN,PDIP-20 7.62 mm,https://www.digikey.com/en/products/detail/texas-instruments/SN74LVC245AN/377483
+U2,1,Adjustable shunt reference Texas Instruments,TL431BILP,TO-92-3,https://www.digikey.com/en/products/detail/texas-instruments/TL431BILP/1905975
+D_CH0_LOW + D_CH0_HIGH,2,Switching diode,1N4148-TAP,DO-35 axial,https://www.digikey.com/en/products/detail/vishay-general-semiconductor-diodes-division/1N4148-TAP/3104296
+D9,1,Schottky series feed diode,1N5817-E3/54,DO-41 axial,https://www.digikey.com/en/products/detail/vishay-general-semiconductor-diodes-division/1N5817-E3-54/1023533
+R101,1,Resistor,470 ohm 1% 1/4 W,Axial,https://www.digikey.com/en/products/detail/yageo/MFR-25FBF52-470R/9138172
+R102 + R103,2,Resistor,5.1 kohm 1% 1/4 W,Axial,https://www.digikey.com/en/products/detail/yageo/MFR-25FBF52-5K1/9138194
+R104,1,Resistor,330 ohm 1% 1/4 W,Axial,
+R105,1,Resistor,1 Mohm 1% 1/4 W,Axial,
+R5 + R6,2,Resistor,820 ohm 1% 1/4 W,Axial,
+R7,1,Resistor,10 kohm 1% 1/4 W,Axial,
+C100,1,Ceramic capacitor,100 pF C0G C317C101J2G5TA,Radial THT,https://www.digikey.com/en/products/detail/kemet/C317C101J2G5TA/817975
+C2,1,Polar aluminum electrolytic,22 uF 16 V,Radial THT,
+C3 + C4,2,Ceramic capacitor,100 nF X7R,Radial THT,
+Breadboard,1,Solderless breadboard,830 tie points,2.54 mm,
+Jumpers,1,Wire kit,Male-male plus female-male when Pico is off board,2.54 mm Dupont,
+Pico 2,1,Existing Pico 2 and USB cable,With headers installed,2.54 mm,
